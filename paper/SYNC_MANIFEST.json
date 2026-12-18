@@ -1,0 +1,2201 @@
+{
+  "schema": "bran-paper-figure-sync-v1",
+  "synced_utc": "2026-12-18T14:17:41Z",
+  "description": "Figure code, the scripts that compose the submission figure set, figure facts, Font Awesome icons and disclosure-safe aggregate source data copied from the author's workspace. source_sha256 is the workspace original. sha256 is the repository copy after the patches listed for that file. BioRender artwork is never copied, only the crop scripts. font_awesome_fallback_source names the archived workspace script whose lines the icon fallback reuses. aggregate_sources lists every restricted aggregate that a source data table names in source_file with the SHA-256 it records in source_sha256. verified_at_sync True means the sync hashed the file at workspace_path and found that value. The aggregates themselves are not copied. repository_edit 1 marks a file whose comments, docstrings or checks were edited in the repository after the sync. Code that builds a figure was not changed by those edits.",
+  "workspace_folders": [
+    "BRAN_FIGURES_PPT_2026-12-12",
+    "BRAN_FIGURES_FINAL_2026-12-12",
+    "BRAN_FIGURE_1_2026-12-12"
+  ],
+  "figures": [
+    "fig1",
+    "fig2",
+    "fig3",
+    "fig4",
+    "fig5",
+    "fig6",
+    "ed1",
+    "ed2",
+    "ed3",
+    "ed4"
+  ],
+  "files": [
+    {
+      "path": "paper/bran_pptx.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/bran_pptx.py",
+      "kind": "toolkit",
+      "source_sha256": "3d9546564abb8191f5953b45f6b3677d472c28c3780fc26d3d64532032e95407",
+      "patches": {
+        "soffice_path": 1,
+        "arial_path": 1,
+        "optional_render": 1,
+        "repository_edit": 1
+      },
+      "sha256": "9d50f75017cd8fb9d44c6f0b260e09c8d0304288f0c060e194c29c1796634caa"
+    },
+    {
+      "path": "paper/combine_figures_deck.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/combine_figures_deck.py",
+      "kind": "figure_deck_script",
+      "source_sha256": "9bab005707714db6948080d5ed3cd40c9b181c281e23448cfb075c5e781ba39a",
+      "patches": {
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "8c3e8dc1b6d49327eebff79450fbcacaa8ff43a14971d32f189558864af5d8c2"
+    },
+    {
+      "path": "paper/compose_final.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/compose_final.py",
+      "kind": "figure_compose_script",
+      "source_sha256": "2ae202eedf005fce55d854eeed49a69740cf9e1a1ce105f4da2cc5a70fae5c84",
+      "patches": {
+        "figure_out": 1,
+        "optional_preview_copy": 1,
+        "optional_render": 1,
+        "repository_edit": 1
+      },
+      "sha256": "cab8a0875c3373542978449572d017652b880de093a6d4d6fea3937410d1702d"
+    },
+    {
+      "path": "paper/ed1/build_ed1.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed1/build_ed1.py",
+      "kind": "figure_build_script",
+      "source_sha256": "7690cdd89a07266f571939b522508d50d244038da9305b39e157213771cf9999",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "70c59839321d48442cd8fe8e15faae2d6baeeb5824f4d936bf5a7aa7074d0350"
+    },
+    {
+      "path": "paper/ed1/check_ed1.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed1/check_ed1.py",
+      "kind": "figure_check_script",
+      "source_sha256": "dfb7491dac0406d7985733764894123d7ea9e772e5196c1cdc24d0924728682c",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "6099a02c84e9b946a3eafcab8e0a09c1b98fb9562e81a102b6b3afe0a5724e23"
+    },
+    {
+      "path": "paper/ed2/build_ed2.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed2/build_ed2.py",
+      "kind": "figure_build_script",
+      "source_sha256": "3dd3ade0d5f6d54a14f70b8281ce7e956f69686a24b9eca75f88b9b7b4592c6b",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "fe7a94dee811a7185e5c38c76fcdd31ccdc15304225505eac664a2357b86b92b"
+    },
+    {
+      "path": "paper/ed2/check_ed2.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed2/check_ed2.py",
+      "kind": "figure_check_script",
+      "source_sha256": "490603de9e87a7ae7040e95477f67713ddd29a0d0dc876064f637b661a7d7701",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "b308dbbc82c64f948001d6fd319cf8e99989b7589743f20c7b3318eab23df535"
+    },
+    {
+      "path": "paper/ed3/build_ed3.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed3/build_ed3.py",
+      "kind": "figure_build_script",
+      "source_sha256": "05639f41a737ed8d5f12f9c98dbb086676b721300e82a2b6a1f5ecbf4f0e6e64",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "4849ef471e7a1adbae1690b852da68c0cb9db489748cfdd55e2d00e79057f500"
+    },
+    {
+      "path": "paper/ed3/check_ed3.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed3/check_ed3.py",
+      "kind": "figure_check_script",
+      "source_sha256": "ce7c4ab95577aa98d328eb42ffe8526fa08affaf739854af51a85cb4b9c6e33d",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "408e2aa87fd2d0c8bf3062eb620b1f7d532650b40bcc519d024ff7dbac3023e6"
+    },
+    {
+      "path": "paper/ed4/build_ed4.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed4/build_ed4.py",
+      "kind": "figure_build_script",
+      "source_sha256": "a73e298ffdc0cedde04cfeb03dd308534b47f5f823ab38e52963b008d0506826",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "icon_biorender_people_path": 1,
+        "repository_edit": 1
+      },
+      "sha256": "a4d7b81d3fe4bb8455f5ddb42fadb74081ef1647ddad026738b41c3a829606b5"
+    },
+    {
+      "path": "paper/ed4/check_ed4.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/ed4/check_ed4.py",
+      "kind": "figure_check_script",
+      "source_sha256": "685dfbe44805b45091b4249423fbdfe077563d49b7a37d814eab0d9f023ecafc",
+      "patches": {
+        "source_data": 1,
+        "extended_data_out": 1,
+        "icon_biorender_people_path": 1,
+        "repository_edit": 1
+      },
+      "sha256": "5296233d91c01f727835307aa66177fb25566d2b46cccb02ac711b16269ebecc"
+    },
+    {
+      "path": "paper/extract/check_cbc.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/check_cbc.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "640118cf6a4418cafe148d2938eac4e8054946fe8f73ab2310ca354dad4019b0",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "51e7a4c81ddaafb2488f94d079311ab20dd5cbd60dc3a950a36c4a6cc1debb0b"
+    },
+    {
+      "path": "paper/extract/check_ed2.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/check_ed2.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "057c4fe1a1223e34b56aa02faa30c7b92696666a50f41f5fa6975f800714d12e",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "0f5cc0bab4ca63391a7228d152c526d162baf252e5f2bade19f16ce204d8c6a3"
+    },
+    {
+      "path": "paper/extract/check_external.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/check_external.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "b6948c968fcd2e1eea1bc139929f46db90375317af9abc0c46389be0c350a430",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "21898ce5e0804df1263a5e18734d50a53bcf54774985dfca9c96d999c620f847"
+    },
+    {
+      "path": "paper/extract/check_fig2.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/check_fig2.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "9490e23a40e326a5dc8882392aafa7fb3eb6fc58cbe93a81262c52c546c40aad",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "0f73a2d8f5c114cfdc4064c3b4ad9f083f70e7038a9e9dca08003f6be0540991"
+    },
+    {
+      "path": "paper/extract/check_fig5c_liver_paired.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/check_fig5c_liver_paired.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "3ebcc8cf8dcf7f0ec3e0a1e91429437030b844ea3b2a73911d8a5666a5327ae6",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "4ef04564b9c6ba6248c2de08a55e64665cb8e94a8730ad54d880cf0aeea3b52f"
+    },
+    {
+      "path": "paper/extract/compare_staging.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/compare_staging.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "f77763af767c5288e55caa5908373bcf72e715b554fe226fe5f5874afc14c17d",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "fcbca94a469bafb14a728f6281202194c637fc6451cc6e803983fa56d070de92"
+    },
+    {
+      "path": "paper/extract/extract_cbc.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_cbc.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "f87d8942b3d971fa6653c113ab47f333e27b21aff0caf67111925ca521695858",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "ba6f5b8fd3bf2397d2772b21682094a749da57eb91a1020f433b28fba38d6bb4"
+    },
+    {
+      "path": "paper/extract/extract_ed1_bran_minus_combined.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_ed1_bran_minus_combined.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "3589abd4ddc801892cbebc571757577694c2757eae41cfea96404772c3658f43",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "e99f7dce0902501b7f3ebff77c32be441ff981129ad34bbf4b8360187f793586"
+    },
+    {
+      "path": "paper/extract/extract_ed1_bran_minus_single_fm.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_ed1_bran_minus_single_fm.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "f096dcbe7527ba451cf0aa7342c03818ecc432f5f13410190c38237a307da88a",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "05cfc6463f6e5a81e46bf0e517e469886f7d569d7accdfb08db0efceab9048e2"
+    },
+    {
+      "path": "paper/extract/extract_ed1_bran_state_by_input.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_ed1_bran_state_by_input.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "ddafdefdc05616bd9a40502fde1b71a326e0ada07900d8a48138b7454b61b9da",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "02ee4dee7b9b0a65db0066efbece1f48cc2aa442b7f9ebd366bdeb68aab3d128"
+    },
+    {
+      "path": "paper/extract/extract_ed1_condition_set.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_ed1_condition_set.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "81ef804ca12fb1fa53b297d84d2e6b074c5db3a0fea1d66fab447cc43999c5e8",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "d11146502bb694fe437772276781adfe91e5933f0f8cac9b2e2d4e8c380ab50c"
+    },
+    {
+      "path": "paper/extract/extract_ed2.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_ed2.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "e70d367d6b0ad23b347e1bc26d57ee994623e101445ae01ecbf90ba7ac874765",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "39240979f9085c957be918d733efb25f77ba971af3804f9d769040a586601ce4"
+    },
+    {
+      "path": "paper/extract/extract_exploratory_series.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_exploratory_series.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "2f3c6740bc2072a915c1579f8d68dda28b0fb191d1389b54a045c84c7433a40d",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "1bf30fde8195b920653f77ad6701e37c9c94ce6ffaf6d8b206aded2958851eef"
+    },
+    {
+      "path": "paper/extract/extract_external.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_external.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "3438150777378a39ffcdb518c88d50eb6c5a5912c1866d7695573a6c93f5de49",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "095f3608d586d151713b08317b94da6e292892b2e07412df230e08ea0390c44a"
+    },
+    {
+      "path": "paper/extract/extract_fig1a_training_sources.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig1a_training_sources.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "865c61ddc9b7178e4bcd30ba0382403c5a92152fbcb93552af120cd3577b292e",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "ca75bcf55e68ccbab04fa9cf4ed1682c1a265cf6b700aa945b448b6739fa20d1"
+    },
+    {
+      "path": "paper/extract/extract_fig2.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig2.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "e5b66c095354f3b872716e1a87a4f2a52d5e58d95f1bb82e66f19ec5f57dd7bc",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "d67fc9d0bbc7dc8a9cca80e2a4e2c41406c1837d76848bad94b7aee43db72f2d"
+    },
+    {
+      "path": "paper/extract/extract_fig3_native_vs_fm.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig3_native_vs_fm.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "0904db43612042fb1944b125874d95e73b05fae2495e67678003fe2a44012515",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "c689852e8ae36485b457933f690d6531868cb98923b3a2a0fbccfbf18a777b9b"
+    },
+    {
+      "path": "paper/extract/extract_fig3b_model_inputs.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig3b_model_inputs.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "eef1d386f89e9b5625fc923c1f795595e179b911c69b643a9cf06901a399bd11",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "5258380caafa3e91a12157be64c2a97a87fe678b11b1eafa4d0046723e9650e9"
+    },
+    {
+      "path": "paper/extract/extract_fig4c_family_fm.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig4c_family_fm.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "8e72a2f7571c56fca8a39925321f66cd22a34e5aab15c41767c2689bb2862060",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "9908ff7c65929f54b78325e128073fef139287ab1a1905631f6aea6fe9ca8fee"
+    },
+    {
+      "path": "paper/extract/extract_fig5a_layout.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5a_layout.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "4fb650a118cba6c099b7fca3b6cac35026921b047acd3d5e8c31ab4f4694548a",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "61c1df203a82434da7302ab93baddbe22167623bb443fcf41ddadd51cccfdea5"
+    },
+    {
+      "path": "paper/extract/extract_fig5a_network.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5a_network.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "0b4bc98b0eaf1a5e9f886214a1166650d3de381a805bd5e18d2a509ac0e012bd",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "28cd4fc868e17bfc98c10677a96ee148e0fe54aeeb7c27486da037f2fb180c3c"
+    },
+    {
+      "path": "paper/extract/extract_fig5b_obesity.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5b_obesity.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "f8164df48e5fcdf490906cafbd13b3e2462b612fd934350e0c6b110392cf5077",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "4623044caefe870adc92df19cbc82c249b82b8f10579ff8a831029ca999706dc"
+    },
+    {
+      "path": "paper/extract/extract_fig5c_liver.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5c_liver.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "6ce15af7a3a6cdee2fb30af907d8fe485991393b192ef72f96b07020c46a8238",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "63f4a166119f82b24f5a3a97b0f991b2b82a1ca1e826fca06f23e5967f5697e5"
+    },
+    {
+      "path": "paper/extract/extract_fig5c_liver_paired.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5c_liver_paired.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "b6bb75de6986bf287b51b0451e0577ef873d5ad386682b4ad26a543ea9e4e377",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "c0c452ecf0326fdb6f4974a7d89242203d49fae1b864f0d37ea516129052ce8c"
+    },
+    {
+      "path": "paper/extract/extract_fig5c_pearson_r.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5c_pearson_r.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "8d618e04601d31fe053ebcab0e9bce1f682985383df299685883ca90c624c538",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "b81d7ed97985c2bd1fe7d643af5e35d9f1b2dbe2fe7ffc391c7ad577814cdc66"
+    },
+    {
+      "path": "paper/extract/extract_fig5d_hb_calibration.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5d_hb_calibration.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "1d3dcea645730becd3a602213155d60c471ce5bff8a50afb881146edbb7dc92b",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "d48f3c6ce76f4c2be9eb41f231dfe56d0420bf259d88fda162ed602b2a58cd90"
+    },
+    {
+      "path": "paper/extract/extract_fig5d_injury_control.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5d_injury_control.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "17b6c64dca57844b11be0370763b13efdef4ecd51ca3bad4681610db273b2aaf",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "349da1a2113140d5fe0751c811708fb316fa6464ad2337046a610f6f4420a1df"
+    },
+    {
+      "path": "paper/extract/extract_fig5d_mortality.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_fig5d_mortality.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "a79d678b8e75b8a2b94406365e45491d8d111967ab7fbbbfab875b6948a87904",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "f258c9b8e7b6c3591695d328fdf654bb4800bd55284384914f384d35223c8e3d"
+    },
+    {
+      "path": "paper/extract/extract_missing_fields.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_missing_fields.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "7296897947f22a1c298bd444307dfa52d4e957e9c76f2354356e220375030956",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "fb2bb10fd4ad8d54b0b5fb296f3d8d5284add44970abff7d4b7d3f625763a017"
+    },
+    {
+      "path": "paper/extract/extract_missing_fields_by_pattern.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_missing_fields_by_pattern.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "06d45867c07e9ca671703a5ff07e6ab101eaed69f8ddc427e106b14c798aab6e",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "d8806b7b09ec83d903208e364a55fca94bd31e8833c74309ed3c00206ded2000"
+    },
+    {
+      "path": "paper/extract/extract_missing_fields_five_pattern.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/extract/extract_missing_fields_five_pattern.py",
+      "kind": "source_data_extract_script",
+      "source_sha256": "cf0b6e9a86a11a60e6b6dbd3ccbf51308c15184dc9d8033e5a1e336832fe34ed",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "13e0f81bc1646c8fa120f0039188309b274620ea23725621efca010686d37632"
+    },
+    {
+      "path": "paper/fig1/FACTS.md",
+      "workspace_source": "BRAN_FIGURE_1_2026-12-12/FACTS.md",
+      "kind": "figure_facts",
+      "source_sha256": "00c663849c0dca5a7030182ea9bb5deb2ed6401a09586ef6c5e215718020b4fe",
+      "patches": {
+        "drafting_instruction": 1,
+        "training_fold": 1,
+        "legend_draft": 1
+      },
+      "sha256": "41db0f5cfc8f7f72146b846ff6db877864f20cd81c18fc822d82b80a94413ccb"
+    },
+    {
+      "path": "paper/fig1/build_fig1.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig1/build_fig1.py",
+      "kind": "figure_build_script",
+      "source_sha256": "eaac33a826cdfda127dea6e1476391a94e9806d6af45d35b4a4048ca2fb4a6f0",
+      "patches": {
+        "source_data": 1,
+        "figure_1_facts": 1,
+        "figure_out": 1,
+        "icon_biorender_dir": 1,
+        "icon_fallback_art": 1,
+        "repository_edit": 1
+      },
+      "font_awesome_fallback_source": {
+        "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig1/build_fig1_v1_fontawesome.py.txt",
+        "source_sha256": "9d978359795f06cc1245e661e5142e8f25fe89b7be15bd76d007ba470064226c"
+      },
+      "sha256": "61eec21dbbf11b3e893a13e84ad95b7139dea9f0a4844073cdfb5b3effdbdd23"
+    },
+    {
+      "path": "paper/fig1/check_fig1.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig1/check_fig1.py",
+      "kind": "figure_check_script",
+      "source_sha256": "6c115cd14d820e0b53c7de4ab319b3257b8a557a514d5b585c2416c11db15da2",
+      "patches": {
+        "source_data": 1,
+        "figure_1_facts": 1,
+        "figure_out": 1,
+        "icon_biorender_dir": 1,
+        "icon_fallback_check": 1,
+        "aggregate_hash": 1,
+        "repository_edit": 1
+      },
+      "sha256": "bb9e4a3983d14a026671c2accdc222f564dc3b79bbd3f67d5bf1ffc4c54df1bf"
+    },
+    {
+      "path": "paper/fig2/build_fig2.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig2/build_fig2.py",
+      "kind": "figure_build_script",
+      "source_sha256": "cc170b22c781b2dd5a29ff8c3aa6714ca72a11c5784963f3371668fcfd66cd70",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "icon_biorender_path": 1,
+        "icon_fallback_photo_vial": 1,
+        "icon_fallback_family_names": 1,
+        "icon_fallback_family_draw": 1,
+        "repository_edit": 1
+      },
+      "font_awesome_fallback_source": {
+        "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig2/build_fig2_v2_fontawesome.py.txt",
+        "source_sha256": "90aaa6b6f77a382251d269f6936fa1b68da8f8a463a964b3a535c1e9b6956637"
+      },
+      "sha256": "335254700d045fce8f84b1fec3793ccbbf46221bd4ac1c3a68a88ef80bf8552d"
+    },
+    {
+      "path": "paper/fig2/check_fig2.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig2/check_fig2.py",
+      "kind": "figure_check_script",
+      "source_sha256": "494ad8a69e3263534860cf127b81099a953ce5b8003608d901251f0738674a78",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "5fd2af32b3dbe3846528a5568d6ebdff357c46206a3d9406f5cd1b29a6fff0c0"
+    },
+    {
+      "path": "paper/fig3/build_fig3.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig3/build_fig3.py",
+      "kind": "figure_build_script",
+      "source_sha256": "852aa3a4a85d8977aa73933b3cb556067b6dfb7612f2c9831927aa81b57ba20a",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "4eaaff2463c6d89e6e4517f9c554e875937977bc59fa4b5b21a580eb152ec31d"
+    },
+    {
+      "path": "paper/fig3/check_fig3.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig3/check_fig3.py",
+      "kind": "figure_check_script",
+      "source_sha256": "b1895372b3472e1aedfd911153bfc0e5d8007c570c94027c1e750a0b816d8879",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "bc733fe54aece99d29f8b78a00a5f091f3a2261987b5f17f8408d9aff275aa8d"
+    },
+    {
+      "path": "paper/fig4/build_fig4.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig4/build_fig4.py",
+      "kind": "figure_build_script",
+      "source_sha256": "1a3758fb1f2f2b1b1d814755addf9ea6f997c16200fd51b4c3e38e023041953f",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "e876a35359defff302e7e62979ce817145dad759e6c3f62351817b7c54211da5"
+    },
+    {
+      "path": "paper/fig4/check_fig4.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig4/check_fig4.py",
+      "kind": "figure_check_script",
+      "source_sha256": "6103b25c24c38a72f93a95297906fc8a1c4e4065c7d6c14741c98310c395ec86",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "bedc99feb4aaa51988ebc3746d5643bd4ba0eafd59d7a9375c0c6844728917c6"
+    },
+    {
+      "path": "paper/fig5/build_fig5.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig5/build_fig5.py",
+      "kind": "figure_build_script",
+      "source_sha256": "aeb69529750560ee6d30cbae796eefe9eb86fddb8e4da5ad18c8241ac69ea21b",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "icon_biorender_eye": 1,
+        "repository_edit": 1
+      },
+      "sha256": "ab59b1fc2727f9036e1a309e3059a09d2e45eb1eda8fdbcde879597ff9556646"
+    },
+    {
+      "path": "paper/fig5/check_fig5.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig5/check_fig5.py",
+      "kind": "figure_check_script",
+      "source_sha256": "2584e1f460a704690590f16967beab79bd86aef0eb205edb4bd5153660d575bb",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "84b7a91c04dca584d9776ddea7dea79b0d9a9bec407d2a1f7bbeb4af0b42b056"
+    },
+    {
+      "path": "paper/fig6/build_fig6.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig6/build_fig6.py",
+      "kind": "figure_build_script",
+      "source_sha256": "47b77e1ee20b37263f718c45dbd3787f436b4136a09e9652fe042489520a4bb5",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "40ac7a42f3edfd3f6730546a3d78ab349238b2696d154f05c2f44c2518ce0c5f"
+    },
+    {
+      "path": "paper/fig6/check_fig6.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/fig6/check_fig6.py",
+      "kind": "figure_check_script",
+      "source_sha256": "aed12d74376f79d7614eb5a940d0eb85ff3c7e1913726ed1563a2c0dca59eff8",
+      "patches": {
+        "source_data": 1,
+        "figure_out": 1,
+        "repository_edit": 1
+      },
+      "sha256": "7bc3d15eb3bea52e7b478dd3446cd62a27332d91b8bb130aabea80aa5bcf3db3"
+    },
+    {
+      "path": "paper/icons/FONT_AWESOME_LICENSE.txt",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/FONT_AWESOME_LICENSE.txt",
+      "kind": "icon_license",
+      "source_sha256": "9b914eae88817d63b576eab5aafde7068c7a1abae125d7cdfb034f1da43a9afc",
+      "patches": {},
+      "sha256": "9b914eae88817d63b576eab5aafde7068c7a1abae125d7cdfb034f1da43a9afc"
+    },
+    {
+      "path": "paper/icons/biorender/crop_anatomy.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/biorender/crop_anatomy.py",
+      "kind": "biorender_crop_script",
+      "source_sha256": "780eb6fdb39ed82e3e11c391d98c10b1451b061a7a103786002cdd9987c34770",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "606889af15375bb816dc48768dc24823145d21eb918cdcbcb2d93341572b1172"
+    },
+    {
+      "path": "paper/icons/biorender/crop_people.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/biorender/crop_people.py",
+      "kind": "biorender_crop_script",
+      "source_sha256": "1ca073c8fbbfc3b2d191a40d88fac1ef1d4faf75aa2598971421081e924f0dfe",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "da2a0734eea0b42b55769e2a1ad650e4ab970665095d63f6338ae1ecfeb49768"
+    },
+    {
+      "path": "paper/icons/svg/ban.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/ban.svg",
+      "kind": "icon",
+      "source_sha256": "417d3dcd4a58ea49a96f45d54f01b6a7d4e7d2c032cb95ae9c52ccc807242af0",
+      "patches": {},
+      "sha256": "417d3dcd4a58ea49a96f45d54f01b6a7d4e7d2c032cb95ae9c52ccc807242af0"
+    },
+    {
+      "path": "paper/icons/svg/bed-pulse.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/bed-pulse.svg",
+      "kind": "icon",
+      "source_sha256": "ec9c5fce165ca5150953f6024d59b5db4412257df2b8c4ef16b42ee2e6e35acf",
+      "patches": {},
+      "sha256": "ec9c5fce165ca5150953f6024d59b5db4412257df2b8c4ef16b42ee2e6e35acf"
+    },
+    {
+      "path": "paper/icons/svg/brain.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/brain.svg",
+      "kind": "icon",
+      "source_sha256": "625b5d3f34883108f2be6d4a12d8f27d518eb3f07fd9fbc53fe8c9c9cb69f35b",
+      "patches": {},
+      "sha256": "625b5d3f34883108f2be6d4a12d8f27d518eb3f07fd9fbc53fe8c9c9cb69f35b"
+    },
+    {
+      "path": "paper/icons/svg/calendar-days.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/calendar-days.svg",
+      "kind": "icon",
+      "source_sha256": "76b667190295475f0e5d62e0ae48dc216689efe43bd7e47252d02e8335fa9222",
+      "patches": {},
+      "sha256": "76b667190295475f0e5d62e0ae48dc216689efe43bd7e47252d02e8335fa9222"
+    },
+    {
+      "path": "paper/icons/svg/camera.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/camera.svg",
+      "kind": "icon",
+      "source_sha256": "67445a10d2ef580689ca7666f2122614ee49799843e36466ec48188732e22464",
+      "patches": {},
+      "sha256": "67445a10d2ef580689ca7666f2122614ee49799843e36466ec48188732e22464"
+    },
+    {
+      "path": "paper/icons/svg/chart-column.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/chart-column.svg",
+      "kind": "icon",
+      "source_sha256": "eaa4a2c6cb243eac8220b4d450988c72f161c5538c9cb268abb0d897735d5d0c",
+      "patches": {},
+      "sha256": "eaa4a2c6cb243eac8220b4d450988c72f161c5538c9cb268abb0d897735d5d0c"
+    },
+    {
+      "path": "paper/icons/svg/chart-line.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/chart-line.svg",
+      "kind": "icon",
+      "source_sha256": "bf5bfd15ed890a4d15aa279236e1d4fee259548bc5aded37432e4a867462c06d",
+      "patches": {},
+      "sha256": "bf5bfd15ed890a4d15aa279236e1d4fee259548bc5aded37432e4a867462c06d"
+    },
+    {
+      "path": "paper/icons/svg/chart-simple.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/chart-simple.svg",
+      "kind": "icon",
+      "source_sha256": "065b681d6230467a5f2a178b98c7a85a6fa6b95b30433b948ceefe5182ebe3f3",
+      "patches": {},
+      "sha256": "065b681d6230467a5f2a178b98c7a85a6fa6b95b30433b948ceefe5182ebe3f3"
+    },
+    {
+      "path": "paper/icons/svg/circle-nodes.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/circle-nodes.svg",
+      "kind": "icon",
+      "source_sha256": "be2bf47b4b007907178b9552769c03f5dcb9a32fbb2ded282a69a83a0f317252",
+      "patches": {},
+      "sha256": "be2bf47b4b007907178b9552769c03f5dcb9a32fbb2ded282a69a83a0f317252"
+    },
+    {
+      "path": "paper/icons/svg/circle-question.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/circle-question.svg",
+      "kind": "icon",
+      "source_sha256": "4f8cd6a803efc2573a3ea8869992ea8d7c700dd5a537b3368b8cff067da63361",
+      "patches": {},
+      "sha256": "4f8cd6a803efc2573a3ea8869992ea8d7c700dd5a537b3368b8cff067da63361"
+    },
+    {
+      "path": "paper/icons/svg/clipboard-list.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/clipboard-list.svg",
+      "kind": "icon",
+      "source_sha256": "4d91f49d1e80a55298ffcd86e14bf1663cbb6e6a105ebd2337eb84ff867c7329",
+      "patches": {},
+      "sha256": "4d91f49d1e80a55298ffcd86e14bf1663cbb6e6a105ebd2337eb84ff867c7329"
+    },
+    {
+      "path": "paper/icons/svg/cubes.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/cubes.svg",
+      "kind": "icon",
+      "source_sha256": "8137883c54495b2a667b3b467270feb49543c9f2fd369c984dbfe4de8b6a0ffa",
+      "patches": {},
+      "sha256": "8137883c54495b2a667b3b467270feb49543c9f2fd369c984dbfe4de8b6a0ffa"
+    },
+    {
+      "path": "paper/icons/svg/database.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/database.svg",
+      "kind": "icon",
+      "source_sha256": "4f009b0dec8c4f544cca0c3b1de6d302350de75811b2cad43bb852d7091e9d70",
+      "patches": {},
+      "sha256": "4f009b0dec8c4f544cca0c3b1de6d302350de75811b2cad43bb852d7091e9d70"
+    },
+    {
+      "path": "paper/icons/svg/diagram-project.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/diagram-project.svg",
+      "kind": "icon",
+      "source_sha256": "97a10f3958e9061ceffaf3534e0a4e7371d56e77e3df7d0183ace44ff71e8ec5",
+      "patches": {},
+      "sha256": "97a10f3958e9061ceffaf3534e0a4e7371d56e77e3df7d0183ace44ff71e8ec5"
+    },
+    {
+      "path": "paper/icons/svg/droplet-slash.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/droplet-slash.svg",
+      "kind": "icon",
+      "source_sha256": "ee5281af83f828838c05c988007ce5a059d6fba71b811d8d407ac973e6358efa",
+      "patches": {},
+      "sha256": "ee5281af83f828838c05c988007ce5a059d6fba71b811d8d407ac973e6358efa"
+    },
+    {
+      "path": "paper/icons/svg/droplet.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/droplet.svg",
+      "kind": "icon",
+      "source_sha256": "bdf14c36e82e35ad3b9c079daa37145d5a160c241f3f9848b0e904a74d2e8fcc",
+      "patches": {},
+      "sha256": "bdf14c36e82e35ad3b9c079daa37145d5a160c241f3f9848b0e904a74d2e8fcc"
+    },
+    {
+      "path": "paper/icons/svg/earth-asia.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/earth-asia.svg",
+      "kind": "icon",
+      "source_sha256": "1e0a9b5241e4c2e29f863c639e32e7fcb3b82c236d08be45d45da8bf7c779677",
+      "patches": {},
+      "sha256": "1e0a9b5241e4c2e29f863c639e32e7fcb3b82c236d08be45d45da8bf7c779677"
+    },
+    {
+      "path": "paper/icons/svg/eye-slash.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/eye-slash.svg",
+      "kind": "icon",
+      "source_sha256": "64745650b32b8b2950d9d1168a362111ddd0561266318696661abff04cce8aff",
+      "patches": {},
+      "sha256": "64745650b32b8b2950d9d1168a362111ddd0561266318696661abff04cce8aff"
+    },
+    {
+      "path": "paper/icons/svg/eye.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/eye.svg",
+      "kind": "icon",
+      "source_sha256": "ad094f1bd50ba70db50bdd7a493dd47e3766021e27cac17f4ceec8f289fda75f",
+      "patches": {},
+      "sha256": "ad094f1bd50ba70db50bdd7a493dd47e3766021e27cac17f4ceec8f289fda75f"
+    },
+    {
+      "path": "paper/icons/svg/file-medical.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/file-medical.svg",
+      "kind": "icon",
+      "source_sha256": "fcf8cb7148bd1104e5c086a8a15316be340e8fc04639d32e930a7a5d690eac91",
+      "patches": {},
+      "sha256": "fcf8cb7148bd1104e5c086a8a15316be340e8fc04639d32e930a7a5d690eac91"
+    },
+    {
+      "path": "paper/icons/svg/flask.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/flask.svg",
+      "kind": "icon",
+      "source_sha256": "e6a156119caead9ab57019a2f805c08424123b307444ab4a01e2da010c023c16",
+      "patches": {},
+      "sha256": "e6a156119caead9ab57019a2f805c08424123b307444ab4a01e2da010c023c16"
+    },
+    {
+      "path": "paper/icons/svg/gauge-high.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/gauge-high.svg",
+      "kind": "icon",
+      "source_sha256": "650336318ebc99afa98f2e2b8f396f2bd1bfc45879d14eae58e07ef0f74b177c",
+      "patches": {},
+      "sha256": "650336318ebc99afa98f2e2b8f396f2bd1bfc45879d14eae58e07ef0f74b177c"
+    },
+    {
+      "path": "paper/icons/svg/heart-pulse.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/heart-pulse.svg",
+      "kind": "icon",
+      "source_sha256": "dd0b0f9c8b5b523f518f02b5af98a56720da9a2bc617f9960680898320c3de8d",
+      "patches": {},
+      "sha256": "dd0b0f9c8b5b523f518f02b5af98a56720da9a2bc617f9960680898320c3de8d"
+    },
+    {
+      "path": "paper/icons/svg/heart.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/heart.svg",
+      "kind": "icon",
+      "source_sha256": "905b5979c219af51cf52aee9ddf5c59bd59c0be426c5e03240c43048d9900c69",
+      "patches": {},
+      "sha256": "905b5979c219af51cf52aee9ddf5c59bd59c0be426c5e03240c43048d9900c69"
+    },
+    {
+      "path": "paper/icons/svg/hospital-user.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/hospital-user.svg",
+      "kind": "icon",
+      "source_sha256": "e86ca86032b763153370f62f99fd34457cded6771ffcee82c48527078778aa0a",
+      "patches": {},
+      "sha256": "e86ca86032b763153370f62f99fd34457cded6771ffcee82c48527078778aa0a"
+    },
+    {
+      "path": "paper/icons/svg/hospital.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/hospital.svg",
+      "kind": "icon",
+      "source_sha256": "988c6cdfc5a965c3a60a7ddf15322ec567c8d38b82e87ed8a02301ad8b2ec485",
+      "patches": {},
+      "sha256": "988c6cdfc5a965c3a60a7ddf15322ec567c8d38b82e87ed8a02301ad8b2ec485"
+    },
+    {
+      "path": "paper/icons/svg/hourglass-half.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/hourglass-half.svg",
+      "kind": "icon",
+      "source_sha256": "a8875d9e41b197d063123b6c196a49f40b8d87588ae9bdbb67456e1ee3ade197",
+      "patches": {},
+      "sha256": "a8875d9e41b197d063123b6c196a49f40b8d87588ae9bdbb67456e1ee3ade197"
+    },
+    {
+      "path": "paper/icons/svg/house-medical.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/house-medical.svg",
+      "kind": "icon",
+      "source_sha256": "653122c47f8ff64c42ac2aacb676e2f834a7fd6bcde93b6e123c1975db748406",
+      "patches": {},
+      "sha256": "653122c47f8ff64c42ac2aacb676e2f834a7fd6bcde93b6e123c1975db748406"
+    },
+    {
+      "path": "paper/icons/svg/image.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/image.svg",
+      "kind": "icon",
+      "source_sha256": "1e586356ee99357f16afe0318f4ce2c56ddbdb9ff22d610fa8fab73a690c4975",
+      "patches": {},
+      "sha256": "1e586356ee99357f16afe0318f4ce2c56ddbdb9ff22d610fa8fab73a690c4975"
+    },
+    {
+      "path": "paper/icons/svg/layer-group.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/layer-group.svg",
+      "kind": "icon",
+      "source_sha256": "50a1aca5f851ba6fd7096757532d0e79bce77c7b8373ad4ecbe18f15d187c13e",
+      "patches": {},
+      "sha256": "50a1aca5f851ba6fd7096757532d0e79bce77c7b8373ad4ecbe18f15d187c13e"
+    },
+    {
+      "path": "paper/icons/svg/list-check.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/list-check.svg",
+      "kind": "icon",
+      "source_sha256": "e4fd9920549f678bfe14e00ce88ba625e33f0ee4e0830bb07f97b4525722c31b",
+      "patches": {},
+      "sha256": "e4fd9920549f678bfe14e00ce88ba625e33f0ee4e0830bb07f97b4525722c31b"
+    },
+    {
+      "path": "paper/icons/svg/lock.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/lock.svg",
+      "kind": "icon",
+      "source_sha256": "536bc716f9dc72a665521930bbc11667b4cdaa489a2fb4c8b71f7ce66e98734a",
+      "patches": {},
+      "sha256": "536bc716f9dc72a665521930bbc11667b4cdaa489a2fb4c8b71f7ce66e98734a"
+    },
+    {
+      "path": "paper/icons/svg/lungs.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/lungs.svg",
+      "kind": "icon",
+      "source_sha256": "f942e89a32a9ca6c817d401e7d2d1117aca3bd7c9a7da4c227cdb6840af166c0",
+      "patches": {},
+      "sha256": "f942e89a32a9ca6c817d401e7d2d1117aca3bd7c9a7da4c227cdb6840af166c0"
+    },
+    {
+      "path": "paper/icons/svg/magnifying-glass-chart.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/magnifying-glass-chart.svg",
+      "kind": "icon",
+      "source_sha256": "39d5efeefe4947a1a612def0ddb660ecdf745d39ef4e69eb6c7c9ac1fbe12e9d",
+      "patches": {},
+      "sha256": "39d5efeefe4947a1a612def0ddb660ecdf745d39ef4e69eb6c7c9ac1fbe12e9d"
+    },
+    {
+      "path": "paper/icons/svg/microscope.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/microscope.svg",
+      "kind": "icon",
+      "source_sha256": "679c5510a4f5b2e8e6180d5057b44c3ef8317de51eb4872c3cea502c424a2657",
+      "patches": {},
+      "sha256": "679c5510a4f5b2e8e6180d5057b44c3ef8317de51eb4872c3cea502c424a2657"
+    },
+    {
+      "path": "paper/icons/svg/notes-medical.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/notes-medical.svg",
+      "kind": "icon",
+      "source_sha256": "36430e422cc0ee8f4b6936520888015b86196185757e0826b1710932d6002543",
+      "patches": {},
+      "sha256": "36430e422cc0ee8f4b6936520888015b86196185757e0826b1710932d6002543"
+    },
+    {
+      "path": "paper/icons/svg/people-group.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/people-group.svg",
+      "kind": "icon",
+      "source_sha256": "82d40c4f978e4a44cc95450a4dc28199ccee34d293f360ae75c1402b708d8e34",
+      "patches": {},
+      "sha256": "82d40c4f978e4a44cc95450a4dc28199ccee34d293f360ae75c1402b708d8e34"
+    },
+    {
+      "path": "paper/icons/svg/person.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/person.svg",
+      "kind": "icon",
+      "source_sha256": "b1c3325a071a5646bd388fb37af4482fd8af4f12b2c7f1bf745344f16aaeb226",
+      "patches": {},
+      "sha256": "b1c3325a071a5646bd388fb37af4482fd8af4f12b2c7f1bf745344f16aaeb226"
+    },
+    {
+      "path": "paper/icons/svg/ruler-vertical.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/ruler-vertical.svg",
+      "kind": "icon",
+      "source_sha256": "48ec535bdf3fef53d5d91a647c1fe6f5b0d4f69c0053736719d340e872ceaefb",
+      "patches": {},
+      "sha256": "48ec535bdf3fef53d5d91a647c1fe6f5b0d4f69c0053736719d340e872ceaefb"
+    },
+    {
+      "path": "paper/icons/svg/sliders.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/sliders.svg",
+      "kind": "icon",
+      "source_sha256": "3a7cbcd22d1adba34bba4240da24b54a24054bc1dc93b88172b9e4c58df159b4",
+      "patches": {},
+      "sha256": "3a7cbcd22d1adba34bba4240da24b54a24054bc1dc93b88172b9e4c58df159b4"
+    },
+    {
+      "path": "paper/icons/svg/snowflake.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/snowflake.svg",
+      "kind": "icon",
+      "source_sha256": "c0930e4d82a4fcfaf8fbff6c491004a862910741766c52a5bfe06e8efd3c4ebb",
+      "patches": {},
+      "sha256": "c0930e4d82a4fcfaf8fbff6c491004a862910741766c52a5bfe06e8efd3c4ebb"
+    },
+    {
+      "path": "paper/icons/svg/square-check.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/square-check.svg",
+      "kind": "icon",
+      "source_sha256": "5f3a739bfcce96cdae222e31fc95f6c64ed7b87b0b89bc162f2b266eddc66430",
+      "patches": {},
+      "sha256": "5f3a739bfcce96cdae222e31fc95f6c64ed7b87b0b89bc162f2b266eddc66430"
+    },
+    {
+      "path": "paper/icons/svg/square-poll-vertical.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/square-poll-vertical.svg",
+      "kind": "icon",
+      "source_sha256": "a39a23bfb7355e0a3a9de9938629e2c5ac16c78c1441f0fca1b91453e8ba7d0a",
+      "patches": {},
+      "sha256": "a39a23bfb7355e0a3a9de9938629e2c5ac16c78c1441f0fca1b91453e8ba7d0a"
+    },
+    {
+      "path": "paper/icons/svg/stethoscope.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/stethoscope.svg",
+      "kind": "icon",
+      "source_sha256": "bb2f1f529272511ba6ea865cb52586f7dd273e680a2630d17d7a44cb9038f63b",
+      "patches": {},
+      "sha256": "bb2f1f529272511ba6ea865cb52586f7dd273e680a2630d17d7a44cb9038f63b"
+    },
+    {
+      "path": "paper/icons/svg/table-cells.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/table-cells.svg",
+      "kind": "icon",
+      "source_sha256": "0c325529d7f774ec077edd48d8999d62ca7fe5276faf4788d4a6dc3e4ec50a7d",
+      "patches": {},
+      "sha256": "0c325529d7f774ec077edd48d8999d62ca7fe5276faf4788d4a6dc3e4ec50a7d"
+    },
+    {
+      "path": "paper/icons/svg/user-doctor.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/user-doctor.svg",
+      "kind": "icon",
+      "source_sha256": "3771b033d773a86a1db92cab505d99ef49698f51202d3c4006871019746c1563",
+      "patches": {},
+      "sha256": "3771b033d773a86a1db92cab505d99ef49698f51202d3c4006871019746c1563"
+    },
+    {
+      "path": "paper/icons/svg/user-group.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/user-group.svg",
+      "kind": "icon",
+      "source_sha256": "f99da143f469c8ae9ef88d2a23d780b5b5e86abc959629cfc1b2c733f06a7f4b",
+      "patches": {},
+      "sha256": "f99da143f469c8ae9ef88d2a23d780b5b5e86abc959629cfc1b2c733f06a7f4b"
+    },
+    {
+      "path": "paper/icons/svg/user.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/user.svg",
+      "kind": "icon",
+      "source_sha256": "d95f1e15ed57f7a31d546f2e92bf33695500bd98a034853223d5f3fd48ef0e46",
+      "patches": {},
+      "sha256": "d95f1e15ed57f7a31d546f2e92bf33695500bd98a034853223d5f3fd48ef0e46"
+    },
+    {
+      "path": "paper/icons/svg/users.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/users.svg",
+      "kind": "icon",
+      "source_sha256": "4ed12a24daf7f5ac008a5e2bf01de895eac8c48886baa277851933912cff36a7",
+      "patches": {},
+      "sha256": "4ed12a24daf7f5ac008a5e2bf01de895eac8c48886baa277851933912cff36a7"
+    },
+    {
+      "path": "paper/icons/svg/vial.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/vial.svg",
+      "kind": "icon",
+      "source_sha256": "d0bef823b60f802e501b8c34f27efcacf5adab63b8ec6b3f80dfdafdcba436eb",
+      "patches": {},
+      "sha256": "d0bef823b60f802e501b8c34f27efcacf5adab63b8ec6b3f80dfdafdcba436eb"
+    },
+    {
+      "path": "paper/icons/svg/vials.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/vials.svg",
+      "kind": "icon",
+      "source_sha256": "f7152bb3ddbeac111ac06b2dff07e06bb685fa0ae104c000149116208ea4f472",
+      "patches": {},
+      "sha256": "f7152bb3ddbeac111ac06b2dff07e06bb685fa0ae104c000149116208ea4f472"
+    },
+    {
+      "path": "paper/icons/svg/weight-scale.svg",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/icons/svg/weight-scale.svg",
+      "kind": "icon",
+      "source_sha256": "38d7ff33624586cf2514ac34725038078007db82ef1b8bdc6d7425ebc65b6fc8",
+      "patches": {},
+      "sha256": "38d7ff33624586cf2514ac34725038078007db82ef1b8bdc6d7425ebc65b6fc8"
+    },
+    {
+      "path": "paper/ledger/build_ledger.py",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/build_ledger.py",
+      "kind": "ledger_script",
+      "source_sha256": "cfb865daa6b2597e3050968365bf012871467e978a56a8c105a5c1d85460414a",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "3e2a031584df3750a6bf1a25c3e7be7dc089abc98bb682c84f3cdce9c9b698d4"
+    },
+    {
+      "path": "paper/ledger/sentence_aliases.json",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/sentence_aliases.json",
+      "kind": "ledger_sentence_aliases",
+      "source_sha256": "c6c8f3c3186c3e6aeb964794916492cb6b6c712b81b6d96131e28cd41aef24b1",
+      "patches": {},
+      "sha256": "c6c8f3c3186c3e6aeb964794916492cb6b6c712b81b6d96131e28cd41aef24b1"
+    },
+    {
+      "path": "paper/ledger/text_numbers.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers.csv",
+      "kind": "ledger_table",
+      "source_sha256": "d211a912e012fc7dac119c509761e87b9ec503c3f210f139253f7efcc2d6c7f6",
+      "patches": {},
+      "sha256": "d211a912e012fc7dac119c509761e87b9ec503c3f210f139253f7efcc2d6c7f6"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.14.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.14.csv",
+      "kind": "ledger_table",
+      "source_sha256": "3cfdf6bd6129d632871ee6c54febf2e9d41eb304edbcbab67b247a4668a0c1c2",
+      "patches": {},
+      "sha256": "3cfdf6bd6129d632871ee6c54febf2e9d41eb304edbcbab67b247a4668a0c1c2"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.15.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.15.csv",
+      "kind": "ledger_table",
+      "source_sha256": "1acf1b9ff40438368f98d5072988069f293a0b338f48b5c782ae916d6191551f",
+      "patches": {},
+      "sha256": "1acf1b9ff40438368f98d5072988069f293a0b338f48b5c782ae916d6191551f"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.16.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.16.csv",
+      "kind": "ledger_table",
+      "source_sha256": "39d38b7a428a30519408777d832ff648336c3771a87931cbd7e3f53d74838385",
+      "patches": {},
+      "sha256": "39d38b7a428a30519408777d832ff648336c3771a87931cbd7e3f53d74838385"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.17.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.17.csv",
+      "kind": "ledger_table",
+      "source_sha256": "11ed649f9f625ffa98aae831413eb9a5ba15cd21ba66c30afd8f2b214a048d38",
+      "patches": {},
+      "sha256": "11ed649f9f625ffa98aae831413eb9a5ba15cd21ba66c30afd8f2b214a048d38"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.18.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.18.csv",
+      "kind": "ledger_table",
+      "source_sha256": "6d26dfa583f4750c6ee3ede6279d0ea410061547b291242106dfc5caf6251d3f",
+      "patches": {},
+      "sha256": "6d26dfa583f4750c6ee3ede6279d0ea410061547b291242106dfc5caf6251d3f"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.19.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.19.csv",
+      "kind": "ledger_table",
+      "source_sha256": "e24831e19cb3a6905dad9a3dcc84c5a5996d522c8b9bdc0fe61d9fe2178894d6",
+      "patches": {},
+      "sha256": "e24831e19cb3a6905dad9a3dcc84c5a5996d522c8b9bdc0fe61d9fe2178894d6"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.20.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.20.csv",
+      "kind": "ledger_table",
+      "source_sha256": "e24831e19cb3a6905dad9a3dcc84c5a5996d522c8b9bdc0fe61d9fe2178894d6",
+      "patches": {},
+      "sha256": "e24831e19cb3a6905dad9a3dcc84c5a5996d522c8b9bdc0fe61d9fe2178894d6"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.21.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.21.csv",
+      "kind": "ledger_table",
+      "source_sha256": "b262a065b8388e51ce57a55da5473045eddebc4198c26dd01ec7e59c7b4df582",
+      "patches": {},
+      "sha256": "b262a065b8388e51ce57a55da5473045eddebc4198c26dd01ec7e59c7b4df582"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.28.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.28.csv",
+      "kind": "ledger_table",
+      "source_sha256": "ba2ab97ac1ff22cf1a203434b9878a1473cd0eb20b64d175aaa6953b62113b21",
+      "patches": {},
+      "sha256": "ba2ab97ac1ff22cf1a203434b9878a1473cd0eb20b64d175aaa6953b62113b21"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.28.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.28.log",
+      "kind": "ledger_log",
+      "source_sha256": "85e9f2f4a45926ab8b2f69de492a85a699738ca544f10f08684ac40031357350",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "789b50533137e9f9e7ad0c678df6cf9b4f78f7ba264ae91fa6ec3098addc4d33"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.33.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.33.csv",
+      "kind": "ledger_table",
+      "source_sha256": "681e1172a5163225bf895ee7def583ac8d54dc8639e977e11662278997de447e",
+      "patches": {},
+      "sha256": "681e1172a5163225bf895ee7def583ac8d54dc8639e977e11662278997de447e"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.33.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.33.log",
+      "kind": "ledger_log",
+      "source_sha256": "eaa35c987a13810e50e2f37022c7e7bcf391663d0e43bd8286d08f63bfc14223",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "1087aee78ed01eda635b0b832d1c17f18563878db3b7fde2f97fbb87b591056a"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.3.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.3.csv",
+      "kind": "ledger_table",
+      "source_sha256": "be4d4bb90861240af0ab9fbc373d9e7f12f252ced3f1da08bdf2bec2fec62a19",
+      "patches": {},
+      "sha256": "be4d4bb90861240af0ab9fbc373d9e7f12f252ced3f1da08bdf2bec2fec62a19"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.3.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.3.log",
+      "kind": "ledger_log",
+      "source_sha256": "37350c741d237bd487927f06bfa2b07072b2170044c0405cffbfb852a2fd41b7",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "f07f7cea5204ed15b665b05df73011466f3202bd8ae31391d110dae4eb1a99d3"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.4.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.4.csv",
+      "kind": "ledger_table",
+      "source_sha256": "094f1e45aa849cab7ec8252a00925caa4e5a3e56203db7a508689bf723f5842f",
+      "patches": {},
+      "sha256": "094f1e45aa849cab7ec8252a00925caa4e5a3e56203db7a508689bf723f5842f"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.4.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.4.log",
+      "kind": "ledger_log",
+      "source_sha256": "30e375133abc820b3dd930bb2f4ed961d8234acf87a4149a94e740ba17b4f1d4",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "b967123a2dcd05d8144907bbc86dc24b0573cdf4a22ff23fbb39423fa2eb7552"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.5.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.5.csv",
+      "kind": "ledger_table",
+      "source_sha256": "6e991bce710baed1d6c1cd4a65c4472e93e84fab4ed1f92bd950e60ca23f56b2",
+      "patches": {},
+      "sha256": "6e991bce710baed1d6c1cd4a65c4472e93e84fab4ed1f92bd950e60ca23f56b2"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.5.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.5.log",
+      "kind": "ledger_log",
+      "source_sha256": "a527af0629b34e7496f4eef3fffdb6b850a44baf2e3f448b50774193dd410469",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "9b462fec5c4ab11de7ad26c1f0b7dbd8ac55e198e2f00cb280a966f02c9d6eaa"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.6.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.6.csv",
+      "kind": "ledger_table",
+      "source_sha256": "7f18546debc0fb48986a4bf32a35b1dce723c337a66b0362975274d06eb5af39",
+      "patches": {},
+      "sha256": "7f18546debc0fb48986a4bf32a35b1dce723c337a66b0362975274d06eb5af39"
+    },
+    {
+      "path": "paper/ledger/text_numbers_V3.6.log",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.6.log",
+      "kind": "ledger_log",
+      "source_sha256": "b53a109d06ac36095b83768adf15275b0df41d2b99709edb8887e2a0cff32eee",
+      "patches": {
+        "workspace_prefix": 1
+      },
+      "sha256": "db80588ee3fc5b530c01a86750fd37d6654aec1131bf6fafebe087bb3ba40303"
+    },
+    {
+      "path": "paper/palette/cvd_check.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/palette/cvd_check.py",
+      "kind": "palette_script",
+      "source_sha256": "69d2c1da8820878d2f64a9ab65ecd9b8272e1580a123cf899284a3f0634fb96a",
+      "patches": {},
+      "sha256": "69d2c1da8820878d2f64a9ab65ecd9b8272e1580a123cf899284a3f0634fb96a"
+    },
+    {
+      "path": "paper/palette/cvd_pastel.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/palette/cvd_pastel.py",
+      "kind": "palette_script",
+      "source_sha256": "7e2a01e1bf2a319c9c83026e479b5418a38b4bbc9c3171e753e39296b7e2c099",
+      "patches": {},
+      "sha256": "7e2a01e1bf2a319c9c83026e479b5418a38b4bbc9c3171e753e39296b7e2c099"
+    },
+    {
+      "path": "paper/palette/cvd_red.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/palette/cvd_red.py",
+      "kind": "palette_script",
+      "source_sha256": "172eb12159e65aa811ecb355783ca3f12021b22578bc622b66567eebbcb1a61f",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "5ea28948c96b577fefd8db271217b441113a90eca22e2d2157740f01049a51cf"
+    },
+    {
+      "path": "paper/palette/cvd_shared.py",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/palette/cvd_shared.py",
+      "kind": "palette_script",
+      "source_sha256": "bacec793c7a5c9467f10e0d29bdbc6913ced856ed3b27c37514bd80fc419f099",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "425613d1dee8ea48f965aaef1d32be00fd2a4c63a01bf0d5b6c28072e268635d"
+    },
+    {
+      "path": "paper/rebuild_all.sh",
+      "workspace_source": "BRAN_FIGURES_PPT_2026-12-12/rebuild_all.sh",
+      "kind": "workspace_rebuild_script",
+      "source_sha256": "f0abd0fd9f3903d5389bee62baeadb6b637696ddc260bcd76ac2613008fd2fca",
+      "patches": {
+        "repository_edit": 1
+      },
+      "sha256": "bab55ea48e57a0003adea6cc9df616b9955dcae0c2587cd2045f6a876d385e77"
+    },
+    {
+      "path": "paper/source_data/cbc_b_mae.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_b_mae.csv",
+      "kind": "source_data_table",
+      "source_sha256": "a7e439d2eca2692081092c1a8c11072c3f0c55cf71bb530ab9e3e66d9ebcfe30",
+      "patches": {},
+      "sha256": "a7e439d2eca2692081092c1a8c11072c3f0c55cf71bb530ab9e3e66d9ebcfe30"
+    },
+    {
+      "path": "paper/source_data/cbc_b_reference_intervals.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_b_reference_intervals.csv",
+      "kind": "source_data_table",
+      "source_sha256": "ac510b58b3761cac2c1eb7bd700ac2b2759d2b4a3fdb14315ab6e28abbac20ee",
+      "patches": {},
+      "sha256": "ac510b58b3761cac2c1eb7bd700ac2b2759d2b4a3fdb14315ab6e28abbac20ee"
+    },
+    {
+      "path": "paper/source_data/cbc_b_retina_age_paired_difference.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_b_retina_age_paired_difference.csv",
+      "kind": "source_data_table",
+      "source_sha256": "140cde8853bae5a6f744c5a4d8c703b91265e917695b1209fc374381431d182a",
+      "patches": {},
+      "sha256": "140cde8853bae5a6f744c5a4d8c703b91265e917695b1209fc374381431d182a"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_a_mae_relative_to_median.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_a_mae_relative_to_median.csv",
+      "kind": "source_data_table",
+      "source_sha256": "9adec4cc6da1645b93675ceddf14eb8b6817a63ae6069ecf22e729676cddec0d",
+      "patches": {},
+      "sha256": "9adec4cc6da1645b93675ceddf14eb8b6817a63ae6069ecf22e729676cddec0d"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_b_bran_without_retina_minus_ridge.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_b_bran_without_retina_minus_ridge.csv",
+      "kind": "source_data_table",
+      "source_sha256": "ae7fc0b215d9b99b550a4bf2c30557c6ded61794d9fde79533bb5ed276857c32",
+      "patches": {},
+      "sha256": "ae7fc0b215d9b99b550a4bf2c30557c6ded61794d9fde79533bb5ed276857c32"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_c_low_hemoglobin.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_c_low_hemoglobin.csv",
+      "kind": "source_data_table",
+      "source_sha256": "8193a1c091d16dfee2f7e52fecd0046e3c2908470c117e4453fbe3e5df1b8a60",
+      "patches": {},
+      "sha256": "8193a1c091d16dfee2f7e52fecd0046e3c2908470c117e4453fbe3e5df1b8a60"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_d_downstream_macro_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_d_downstream_macro_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "053ed467aee2736ea43098a14b9d428afd7f4603dadf8f05c51eabdac77193cd",
+      "patches": {},
+      "sha256": "053ed467aee2736ea43098a14b9d428afd7f4603dadf8f05c51eabdac77193cd"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_e_bran_minus_ridge_retinal.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_e_bran_minus_ridge_retinal.csv",
+      "kind": "source_data_table",
+      "source_sha256": "b0326e4e2742ac2344f99da3ab2e4c4ca0e8d54fbb86d14255192a5913b3f464",
+      "patches": {},
+      "sha256": "b0326e4e2742ac2344f99da3ab2e4c4ca0e8d54fbb86d14255192a5913b3f464"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_f_low_hemoglobin_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_f_low_hemoglobin_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "088855b1ae1b5d7d5ce290ead73035028ed7d4117c4ce329f0e0a2c536edf9c8",
+      "patches": {},
+      "sha256": "088855b1ae1b5d7d5ce290ead73035028ed7d4117c4ce329f0e0a2c536edf9c8"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_g_downstream_four_arms.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_g_downstream_four_arms.csv",
+      "kind": "source_data_table",
+      "source_sha256": "d28225b5c81da2b980210ca0b74a02924d3f13818db10648d1d32e3944dd90d1",
+      "patches": {},
+      "sha256": "d28225b5c81da2b980210ca0b74a02924d3f13818db10648d1d32e3944dd90d1"
+    },
+    {
+      "path": "paper/source_data/cbc_ed_h_calibration_low_hemoglobin.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/cbc_ed_h_calibration_low_hemoglobin.csv",
+      "kind": "source_data_table",
+      "source_sha256": "4623189199a24b61d16d18c78dbb50a9db08f41d86e393f3b474b5516dea7f57",
+      "patches": {},
+      "sha256": "4623189199a24b61d16d18c78dbb50a9db08f41d86e393f3b474b5516dea7f57"
+    },
+    {
+      "path": "paper/source_data/ed1_bran_minus_combined.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_bran_minus_combined.csv",
+      "kind": "source_data_table",
+      "source_sha256": "6bbc88936b7f715536ddbbe2a530235c0d53915ebd69789e53a730fb789a4fdd",
+      "patches": {},
+      "sha256": "6bbc88936b7f715536ddbbe2a530235c0d53915ebd69789e53a730fb789a4fdd"
+    },
+    {
+      "path": "paper/source_data/ed1_bran_minus_single_fm.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_bran_minus_single_fm.csv",
+      "kind": "source_data_table",
+      "source_sha256": "081567644ade4447ac10f52376acd332b0743aca5b730d0dc4eefc403e8bd581",
+      "patches": {},
+      "sha256": "081567644ade4447ac10f52376acd332b0743aca5b730d0dc4eefc403e8bd581"
+    },
+    {
+      "path": "paper/source_data/ed1_bran_reference.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_bran_reference.csv",
+      "kind": "source_data_table",
+      "source_sha256": "d2ab5d99bb25fed299ee95c3508d070619626ff8f08527938df5a50ca21d3d2a",
+      "patches": {},
+      "sha256": "d2ab5d99bb25fed299ee95c3508d070619626ff8f08527938df5a50ca21d3d2a"
+    },
+    {
+      "path": "paper/source_data/ed1_bran_state_by_input.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_bran_state_by_input.csv",
+      "kind": "source_data_table",
+      "source_sha256": "f8c9658d8c08cefd7bfe37f06d703c63bf4550f919bcae21272dba840f34a4d1",
+      "patches": {},
+      "sha256": "f8c9658d8c08cefd7bfe37f06d703c63bf4550f919bcae21272dba840f34a4d1"
+    },
+    {
+      "path": "paper/source_data/ed1_condition_set_sensitivity.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_condition_set_sensitivity.csv",
+      "kind": "source_data_table",
+      "source_sha256": "949df18c0120c7dc8c8d18c270242921514e7cf2801b4014f40a15652a3343f9",
+      "patches": {},
+      "sha256": "949df18c0120c7dc8c8d18c270242921514e7cf2801b4014f40a15652a3343f9"
+    },
+    {
+      "path": "paper/source_data/ed1_single_vs_combined.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed1_single_vs_combined.csv",
+      "kind": "source_data_table",
+      "source_sha256": "99401878b8182b5c0a225a33c59bf7389b1135c341981a4625ae1c366c75b869",
+      "patches": {},
+      "sha256": "99401878b8182b5c0a225a33c59bf7389b1135c341981a4625ae1c366c75b869"
+    },
+    {
+      "path": "paper/source_data/ed2_paired_auroc_difference.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/ed2_paired_auroc_difference.csv",
+      "kind": "source_data_table",
+      "source_sha256": "478cbf15ce58edbe475b0783e7892c20a7f0a0e7b982a9d635d56010b94f64d1",
+      "patches": {},
+      "sha256": "478cbf15ce58edbe475b0783e7892c20a7f0a0e7b982a9d635d56010b94f64d1"
+    },
+    {
+      "path": "paper/source_data/external_b_knhanes_macro_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/external_b_knhanes_macro_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "6a9dcfd82ef0822b22f3c71de76f345f838a9f4fdbdc40ddddb9e5935e87973f",
+      "patches": {},
+      "sha256": "6a9dcfd82ef0822b22f3c71de76f345f838a9f4fdbdc40ddddb9e5935e87973f"
+    },
+    {
+      "path": "paper/source_data/external_c_inspire_mortality_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/external_c_inspire_mortality_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "c30f8d02d977f04587beabbaf94b6639f1543e0596c6157ea53776813f13f314",
+      "patches": {},
+      "sha256": "c30f8d02d977f04587beabbaf94b6639f1543e0596c6157ea53776813f13f314"
+    },
+    {
+      "path": "paper/source_data/external_d_hirid_hemoglobin_mae.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/external_d_hirid_hemoglobin_mae.csv",
+      "kind": "source_data_table",
+      "source_sha256": "8cd5d0df2aed779db91be90c975ea0b38a668a017e8c77612682ad8227d44665",
+      "patches": {},
+      "sha256": "8cd5d0df2aed779db91be90c975ea0b38a668a017e8c77612682ad8227d44665"
+    },
+    {
+      "path": "paper/source_data/fig1a_training_sources.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig1a_training_sources.csv",
+      "kind": "source_data_table",
+      "source_sha256": "a86742f646f2ddb6d2c727972a9b635a53c712db47836317d53f13ce22f0e674",
+      "patches": {},
+      "sha256": "a86742f646f2ddb6d2c727972a9b635a53c712db47836317d53f13ce22f0e674"
+    },
+    {
+      "path": "paper/source_data/fig2_b_condition_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig2_b_condition_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "5e1ae5bc31ddbd3399a0cf709b8a89d18c99789f62896a0e8bd40ccb10a7bf1a",
+      "patches": {},
+      "sha256": "5e1ae5bc31ddbd3399a0cf709b8a89d18c99789f62896a0e8bd40ccb10a7bf1a"
+    },
+    {
+      "path": "paper/source_data/fig2_b_macro_gain_table.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig2_b_macro_gain_table.csv",
+      "kind": "source_data_table",
+      "source_sha256": "59fcd25ecdf368689bfd16800a2ad7c861debe8750f228d25db9298ac4b69bc3",
+      "patches": {},
+      "sha256": "59fcd25ecdf368689bfd16800a2ad7c861debe8750f228d25db9298ac4b69bc3"
+    },
+    {
+      "path": "paper/source_data/fig2_c_condition_difference.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig2_c_condition_difference.csv",
+      "kind": "source_data_table",
+      "source_sha256": "58a8709e307e3f1c559e9dbf6b86e209805907897d8707681c9dd0e81464881e",
+      "patches": {},
+      "sha256": "58a8709e307e3f1c559e9dbf6b86e209805907897d8707681c9dd0e81464881e"
+    },
+    {
+      "path": "paper/source_data/fig2_c_family_mean.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig2_c_family_mean.csv",
+      "kind": "source_data_table",
+      "source_sha256": "0ee0f0828e48d51005c76e1e6f6c18348090c7b0f1092e14af8ca3465dfa1f55",
+      "patches": {},
+      "sha256": "0ee0f0828e48d51005c76e1e6f6c18348090c7b0f1092e14af8ca3465dfa1f55"
+    },
+    {
+      "path": "paper/source_data/fig2_text_macro_auroc_by_input.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig2_text_macro_auroc_by_input.csv",
+      "kind": "source_data_table",
+      "source_sha256": "9d0cad8f63fbbc40e086046f86dd03f353726e641864c97d5f4670037a425e82",
+      "patches": {},
+      "sha256": "9d0cad8f63fbbc40e086046f86dd03f353726e641864c97d5f4670037a425e82"
+    },
+    {
+      "path": "paper/source_data/fig3a_macro_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig3a_macro_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "f09bde7eed7ed55e23387ed97c0c61dcc9caae1b03fd73982fcde78fe9ba76c9",
+      "patches": {},
+      "sha256": "f09bde7eed7ed55e23387ed97c0c61dcc9caae1b03fd73982fcde78fe9ba76c9"
+    },
+    {
+      "path": "paper/source_data/fig3b_model_inputs.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig3b_model_inputs.csv",
+      "kind": "source_data_table",
+      "source_sha256": "fb891ce191e38aba6208375b14960b1ad17b95404a599ec36ed3c65200699d9c",
+      "patches": {},
+      "sha256": "fb891ce191e38aba6208375b14960b1ad17b95404a599ec36ed3c65200699d9c"
+    },
+    {
+      "path": "paper/source_data/fig3b_model_inputs_basis.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig3b_model_inputs_basis.csv",
+      "kind": "source_data_table",
+      "source_sha256": "32db33a1078a48bf4ad98521dff2c2a4df3ab7050d0ab83d82a6c86450b3d312",
+      "patches": {},
+      "sha256": "32db33a1078a48bf4ad98521dff2c2a4df3ab7050d0ab83d82a6c86450b3d312"
+    },
+    {
+      "path": "paper/source_data/fig3c_family_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig3c_family_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "993988389b523affe2c2c47f44db085482f461e7f9f93e6af9d309d4994215d0",
+      "patches": {},
+      "sha256": "993988389b523affe2c2c47f44db085482f461e7f9f93e6af9d309d4994215d0"
+    },
+    {
+      "path": "paper/source_data/fig4c_family_fm.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig4c_family_fm.csv",
+      "kind": "source_data_table",
+      "source_sha256": "459900b474b23c5ca1d44baf9258303ddc018e37fa540cfb968487edfec78c54",
+      "patches": {},
+      "sha256": "459900b474b23c5ca1d44baf9258303ddc018e37fa540cfb968487edfec78c54"
+    },
+    {
+      "path": "paper/source_data/fig5a_edges.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5a_edges.csv",
+      "kind": "source_data_table",
+      "source_sha256": "c0b8fe97c0b3656da74d6dd5e72cc1cfccadbf98f0f9922a08051669052f5f0b",
+      "patches": {},
+      "sha256": "c0b8fe97c0b3656da74d6dd5e72cc1cfccadbf98f0f9922a08051669052f5f0b"
+    },
+    {
+      "path": "paper/source_data/fig5a_highlighted_pair.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5a_highlighted_pair.csv",
+      "kind": "source_data_table",
+      "source_sha256": "ab505f7e61a2b507361deea3036b5a7e67aea99044f763862411e598e6db6c28",
+      "patches": {},
+      "sha256": "ab505f7e61a2b507361deea3036b5a7e67aea99044f763862411e598e6db6c28"
+    },
+    {
+      "path": "paper/source_data/fig5a_layout.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5a_layout.csv",
+      "kind": "source_data_table",
+      "source_sha256": "b6b67bfba8e47c5d71aba194ea9c140b04d12b427d89bf2618c3310fa9d0db43",
+      "patches": {},
+      "sha256": "b6b67bfba8e47c5d71aba194ea9c140b04d12b427d89bf2618c3310fa9d0db43"
+    },
+    {
+      "path": "paper/source_data/fig5a_nodes.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5a_nodes.csv",
+      "kind": "source_data_table",
+      "source_sha256": "695d1a5853585e731940dbf34072f333e81d116e4c4b18f270f3a437b1367fdc",
+      "patches": {},
+      "sha256": "695d1a5853585e731940dbf34072f333e81d116e4c4b18f270f3a437b1367fdc"
+    },
+    {
+      "path": "paper/source_data/fig5b_groups.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5b_groups.csv",
+      "kind": "source_data_table",
+      "source_sha256": "72e607be81b2bf48726da79b49eefedbcfee28ebf146f55af596d934cb42d726",
+      "patches": {},
+      "sha256": "72e607be81b2bf48726da79b49eefedbcfee28ebf146f55af596d934cb42d726"
+    },
+    {
+      "path": "paper/source_data/fig5b_recovery.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5b_recovery.csv",
+      "kind": "source_data_table",
+      "source_sha256": "24a60a10433c4f88e85a664bb56e78412a13cac13f57d1e6084214b166bfa300",
+      "patches": {},
+      "sha256": "24a60a10433c4f88e85a664bb56e78412a13cac13f57d1e6084214b166bfa300"
+    },
+    {
+      "path": "paper/source_data/fig5c_liver.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5c_liver.csv",
+      "kind": "source_data_table",
+      "source_sha256": "70cf78e8c9f6a8c2e2aa042eb71daf874c3715ea8882f601acfc9ee5c79286c9",
+      "patches": {},
+      "sha256": "70cf78e8c9f6a8c2e2aa042eb71daf874c3715ea8882f601acfc9ee5c79286c9"
+    },
+    {
+      "path": "paper/source_data/fig5c_liver_paired_change.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5c_liver_paired_change.csv",
+      "kind": "source_data_table",
+      "source_sha256": "58d3214658d9a6ba7045f6dfca07b85fba1e672721ef57874f1bd2d3507d7499",
+      "patches": {},
+      "sha256": "58d3214658d9a6ba7045f6dfca07b85fba1e672721ef57874f1bd2d3507d7499"
+    },
+    {
+      "path": "paper/source_data/fig5c_pearson_r.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5c_pearson_r.csv",
+      "kind": "source_data_table",
+      "source_sha256": "8c9df78ab9555ac8c60bdc53d1deb5a937d39a2cddc2e4e1942562d2fc7eabc6",
+      "patches": {},
+      "sha256": "8c9df78ab9555ac8c60bdc53d1deb5a937d39a2cddc2e4e1942562d2fc7eabc6"
+    },
+    {
+      "path": "paper/source_data/fig5d_hb_calibration.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5d_hb_calibration.csv",
+      "kind": "source_data_table",
+      "source_sha256": "83565e8f219ae1cf0bbd8bb59b6c5929ef06c1ba4d8384d112e26a2852e04f21",
+      "patches": {},
+      "sha256": "83565e8f219ae1cf0bbd8bb59b6c5929ef06c1ba4d8384d112e26a2852e04f21"
+    },
+    {
+      "path": "paper/source_data/fig5d_injury_negative_control.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5d_injury_negative_control.csv",
+      "kind": "source_data_table",
+      "source_sha256": "00393e3eaee35a48e296d0b9cc964739dc948931ef2240b88e6be366e9a07e64",
+      "patches": {},
+      "sha256": "00393e3eaee35a48e296d0b9cc964739dc948931ef2240b88e6be366e9a07e64"
+    },
+    {
+      "path": "paper/source_data/fig5d_mortality.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/fig5d_mortality.csv",
+      "kind": "source_data_table",
+      "source_sha256": "d9232d934969bb6452f3da56144f23b6c3382c86d0aebec3d617d35c54f9c51d",
+      "patches": {},
+      "sha256": "d9232d934969bb6452f3da56144f23b6c3382c86d0aebec3d617d35c54f9c51d"
+    },
+    {
+      "path": "paper/source_data/missing_fields_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/missing_fields_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "51b498bfc64db10d3076fd52d8d9b9fb1bfcf0f62d9cfce46b62181e1218fa0b",
+      "patches": {},
+      "sha256": "51b498bfc64db10d3076fd52d8d9b9fb1bfcf0f62d9cfce46b62181e1218fa0b"
+    },
+    {
+      "path": "paper/source_data/missing_fields_five_pattern_auroc.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/missing_fields_five_pattern_auroc.csv",
+      "kind": "source_data_table",
+      "source_sha256": "b975a364fc22e91c4895772b68aff9d2e9f775342e1b0c06ecc20117307e4fb7",
+      "patches": {},
+      "sha256": "b975a364fc22e91c4895772b68aff9d2e9f775342e1b0c06ecc20117307e4fb7"
+    },
+    {
+      "path": "paper/source_data/missing_fields_paired_by_pattern.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/missing_fields_paired_by_pattern.csv",
+      "kind": "source_data_table",
+      "source_sha256": "6aa2e191c84cb86ab33d1343d1efb3bee681019f9adb6171d92acd6cddc55c03",
+      "patches": {},
+      "sha256": "6aa2e191c84cb86ab33d1343d1efb3bee681019f9adb6171d92acd6cddc55c03"
+    },
+    {
+      "path": "paper/source_data/missing_fields_paired_difference.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/missing_fields_paired_difference.csv",
+      "kind": "source_data_table",
+      "source_sha256": "96351e7f2525651d64c23b3b1284c9ba16f29290587538c46368f5bd37e1ef57",
+      "patches": {},
+      "sha256": "96351e7f2525651d64c23b3b1284c9ba16f29290587538c46368f5bd37e1ef57"
+    },
+    {
+      "path": "paper/source_data/supp_exploratory_series.csv",
+      "workspace_source": "BRAN_FIGURES_FINAL_2026-12-12/source_data/supp_exploratory_series.csv",
+      "kind": "source_data_table",
+      "source_sha256": "3c98e6e425b422df34a5c66f0e6ee04dd2558bd096b92e1db5d20895d8894159",
+      "patches": {},
+      "sha256": "3c98e6e425b422df34a5c66f0e6ee04dd2558bd096b92e1db5d20895d8894159"
+    }
+  ],
+  "aggregate_sources": [
+    {
+      "source_file": "BRAN_ASTHMA_ATTACK_D122_ATTEMPT1/aggregate.json",
+      "sha256": "c2d293ee92065b0945b295c7429e428a4ac5d384e852e5e237053964c771c958",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_ASTHMA_ATTACK_D122_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_BRONCHODILATOR_SOURCE_D93_ATTEMPT2/aggregate.json",
+      "sha256": "40531f908b4c46c5f2c8ae7a18d7a1b89ac191f85ddeead51791f2824b974e68",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_BRONCHODILATOR_SOURCE_D93_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_COGNITIVE_D89_ATTEMPT1/aggregate.json",
+      "sha256": "9b7538a5de98435dd19f6924fd3307c23dd2aec64e2c5be4e5892292f0634917",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_COGNITIVE_D89_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_COGNITIVE_DOMAIN_D99_ATTEMPT1/aggregate.json",
+      "sha256": "3303cd8923e912d3d55f50465123ff8721811d1ff4b5841333555751a4848240",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_COGNITIVE_DOMAIN_D99_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_CYSTATIN_D95_ATTEMPT1/aggregate.json",
+      "sha256": "cd0f7b876c55dfc9d406f2da1f6621319a764a6972426e63c0de5bada306ced4",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_CYSTATIN_D95_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_CONTEXT_D62_ATTEMPT1/aggregate.json",
+      "sha256": "f517d8bab85596ba2047c9ffca0f99fb8a62c7fed420444f2055d68696652209",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_CONTEXT_D62_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_CRP_D64_ATTEMPT1/aggregate.json",
+      "sha256": "d16667e3fcc17d65523a20e33e3cd0914148425991cdbd0572b2869d79c8110b",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_CRP_D64_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_GRIP_D80_ATTEMPT2/aggregate.json",
+      "sha256": "fa4eb2663044054aeebf7ab0cc0959a709ec80ec282cba51981029ee111c0030",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_GRIP_D80_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_LEAN_D81_ATTEMPT1/aggregate.json",
+      "sha256": "2cc0cfd293757db232309d44bea3a436deb726f5526384a9afa21ce4f6f4478c",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_LEAN_D81_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_PHYSIOLOGY_D59_ATTEMPT1/aggregate.json",
+      "sha256": "2d18f5bb8cc2abae580b3c1dfece006642064d8d2d684283e4362cdcceac4296",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_PHYSIOLOGY_D59_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FATIGUE_REPLICATION_D60_ATTEMPT1/aggregate.json",
+      "sha256": "1424625d8199897d4df33f9b6c8a54584cdae09d730c70fbdc46ed0d9088830d",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FATIGUE_REPLICATION_D60_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FIGURE6_PAIRED_2026-10-24/RUN_ATTEMPT1/aggregate.json",
+      "sha256": "8bb48e9b8c18020940d5023a25655748232e6eed4a61d0464a90e46a06c13fe8",
+      "tables": [
+        "fig5a_highlighted_pair.csv"
+      ],
+      "workspace_path": "BRAN_FIGURE6_PAIRED_2026-10-24/RUN_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FIGURE6_ROUTE_GRAPHS_2026-10-24_V2/build/graph_layout.json",
+      "sha256": "872699862e55254600f659b26965c8c91bc2377b49a3a514b1b1b7d1fbc8cb39",
+      "tables": [
+        "fig5a_layout.csv"
+      ],
+      "workspace_path": "BRAN_FIGURE6_ROUTE_GRAPHS_2026-10-24_V2/build/graph_layout.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FIGURE_REVISION_2026-10-21_V2/network/run_attempt4/aggregate.json",
+      "sha256": "1a327d135d6b8fb0c02d8f1d7f5110bec2e62d062e9e81b0fed39491264e7ac4",
+      "tables": [
+        "fig5a_edges.csv",
+        "fig5a_nodes.csv"
+      ],
+      "workspace_path": "BRAN_FIGURE_REVISION_2026-10-21_V2/network/run_attempt4/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_FIRST_MORNING_D97_ATTEMPT1/aggregate.json",
+      "sha256": "0d761e424d0c165a2812f6e3ae9b97c3a681cce33864d843f01b918315a16fbf",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_FIRST_MORNING_D97_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_GLUCOSE_ERASURE_D100_ATTEMPT1/aggregate.json",
+      "sha256": "33da822050b6b331c65f3fc0b2c64ab801ffd4981bd8054a9fe748389ec43c73",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_GLUCOSE_ERASURE_D100_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_GRIP_COGNITION_D92_ATTEMPT1/aggregate.json",
+      "sha256": "da800bd5a8991d994a85c8d6132f9cc3c07752db07f52cc313cadd17e8ad41c1",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_GRIP_COGNITION_D92_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_GRIP_LEAN_JOINT_D87_ATTEMPT1/aggregate.json",
+      "sha256": "483522e712e74a228ff43475e714434a3a08d4c9bd2497b87d5801abdbb14897",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_GRIP_LEAN_JOINT_D87_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_INSULIN_GLUCOSE_D116_ATTEMPT1/aggregate.json",
+      "sha256": "a0540b1c51c2ab1b840a121126865e53a55065a7c8ee54fbc2aaeffb63d1c89f",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_INSULIN_GLUCOSE_D116_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_LIVER_MARKER_D123_ATTEMPT1/aggregate.json",
+      "sha256": "9361335f45c0c4f5541e619700353512e29ddb96fa0340ac06b14921a83ce153",
+      "tables": [
+        "fig5c_liver.csv",
+        "fig5c_liver_paired_change.csv",
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_LIVER_MARKER_D123_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_LIVER_STIFFNESS_D121_ATTEMPT1/aggregate.json",
+      "sha256": "261f036f8f714f78e4cc31805b279885eb84c752455f60a4a73c5495d6384ba2",
+      "tables": [
+        "fig5c_liver.csv",
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_LIVER_STIFFNESS_D121_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_LOWER_EXTREMITY_EFFECT_D107_ATTEMPT2/aggregate.json",
+      "sha256": "a9ad95ca5cc7d87998e274788a84781f7a1c27462624da66897ce3c3219ae259",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_LOWER_EXTREMITY_EFFECT_D107_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_NATMED_PHASE2_2026-10-05/death_replication_9904/EXECUTE_ATTEMPT1/aggregate.json",
+      "sha256": "38b98230529ed0094edd6fbdfb51f2a691c9ff56febc82288ce140f0eaf7660b",
+      "tables": [
+        "fig5d_injury_negative_control.csv",
+        "fig5d_mortality.csv"
+      ],
+      "workspace_path": "BRAN_NATMED_PHASE2_2026-10-05/death_replication_9904/EXECUTE_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_NHANES_FATIGUE_D50_ATTEMPT2/aggregate.json",
+      "sha256": "200d720d44f05479b278a45ccf5c955bdb4a0792509e25b2441ba517a29b2b59",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_NHANES_FATIGUE_D50_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OBESITY_FUNCTION_SOURCE_D85_ATTEMPT1/aggregate.json",
+      "sha256": "1e6c22ed34b72eae47fad9b5cbe2ab57d0cd5b24273fafc9a923c0f7dae38652",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_OBESITY_FUNCTION_SOURCE_D85_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OGTT_D96_ATTEMPT1/aggregate.json",
+      "sha256": "2ccaa60551e589a34f892390c6d1fd3ebaab9e22a5e5b9e95c7459e05b1c683f",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_OGTT_D96_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OGTT_H_D101_ATTEMPT1/aggregate.json",
+      "sha256": "ba70203e69783a3e7b6565767665a998c186cc3cb225f1ccf385bb0ac734c04a",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_OGTT_H_D101_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OGTT_TRIAGE_D112_CLINICAL_ATTEMPT2/aggregate.json",
+      "sha256": "f7f778a06149cafb9c90c8ce82aa01e032e381d09f6686fff6e66e1712666668",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_OGTT_TRIAGE_D112_CLINICAL_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OVERNIGHT_2026-10-01/eye_blood_completion/EXECUTE_ATTEMPT1/aggregate.json",
+      "sha256": "6bc95598f52d7832d9b48bc006d973ab1f22b3266da055b4e86613ec37f85c8a",
+      "tables": [
+        "fig3b_model_inputs_basis.csv",
+        "fig5c_pearson_r.csv",
+        "fig5d_hb_calibration.csv"
+      ],
+      "workspace_path": "BRAN_OVERNIGHT_2026-10-01/eye_blood_completion/EXECUTE_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OVERNIGHT_2026-10-01/missingness_baselines/results/attempt1/aggregate.json",
+      "sha256": "4e7a6e6b0d58f32534e46e5edecb3b75df08e2892394956eff01ae8cb349539d",
+      "tables": [
+        "missing_fields_auroc.csv",
+        "missing_fields_five_pattern_auroc.csv",
+        "missing_fields_paired_by_pattern.csv",
+        "missing_fields_paired_difference.csv"
+      ],
+      "workspace_path": "BRAN_OVERNIGHT_2026-10-01/missingness_baselines/results/attempt1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_OVERNIGHT_2026-10-01/native_vs_fm/runs/execute_attempt3/aggregate.json",
+      "sha256": "84b4a0b40228d2aa794c33af695ffa8a8b469e8d305b0b9e59a8e816c5a0f12f",
+      "tables": [
+        "ed1_bran_minus_combined.csv",
+        "ed1_bran_minus_single_fm.csv",
+        "ed1_bran_reference.csv",
+        "ed1_bran_state_by_input.csv",
+        "ed1_condition_set_sensitivity.csv",
+        "ed1_single_vs_combined.csv",
+        "ed2_paired_auroc_difference.csv",
+        "fig3a_macro_auroc.csv",
+        "fig3b_model_inputs_basis.csv",
+        "fig3c_family_auroc.csv",
+        "fig4c_family_fm.csv"
+      ],
+      "workspace_path": "BRAN_OVERNIGHT_2026-10-01/native_vs_fm/runs/execute_attempt3/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_R7_OBESITY_MODALITY_V1_ATTEMPT4/aggregate.json",
+      "sha256": "9ef991ed6420026f35198887e5242f474b6655d740fd2d875604216e4878cd78",
+      "tables": [
+        "fig5b_groups.csv"
+      ],
+      "workspace_path": "BRAN_R7_OBESITY_MODALITY_V1_ATTEMPT4/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_R7_OBESITY_RECOVERY_V2_ATTEMPT1/aggregate.json",
+      "sha256": "baa2987e750e660789d82bbeb1c214385b01ebe602e8d5d62c226166f198495b",
+      "tables": [
+        "fig5b_recovery.csv"
+      ],
+      "workspace_path": "BRAN_R7_OBESITY_RECOVERY_V2_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_R7_TRAINING_EXPOSURE_E4_2026-09-25/aggregate_table.json",
+      "sha256": "9514f49d252af523867c001934f7da78f939d49797a66a1d00ef44ded1595da4",
+      "tables": [
+        "fig1a_training_sources.csv"
+      ],
+      "workspace_path": "BRAN_R7_TRAINING_EXPOSURE_E4_2026-09-25/aggregate_table.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_RECORDED_CONTRAST_SOURCE_D117_ATTEMPT2/aggregate.json",
+      "sha256": "8c6634ef3eb81f3fb6040b0c8029dc95d478460719d698bde0b32b99c1bb7088",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_RECORDED_CONTRAST_SOURCE_D117_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_RECORDED_HEARING_D119_ATTEMPT1/aggregate.json",
+      "sha256": "e8b7f6c0c5e1f6b753c800b62ff042f038c730c23d92e2ec1a8b8ef15e0a3ec4",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_RECORDED_HEARING_D119_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_RENAL_CONTEXT_D113_ATTEMPT1/aggregate.json",
+      "sha256": "061c6836e4574c81cb9ac3247e92328763cfadef78e5e592051ad9b144bd6f2f",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_RENAL_CONTEXT_D113_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_RENAL_FUNCTIONAL_FORM_D114_ATTEMPT2/aggregate.json",
+      "sha256": "0aa7f566b92a44bae4f9f7d378961e1afe9be6f3dd312eb975f0ac7c443b61ac",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_RENAL_FUNCTIONAL_FORM_D114_ATTEMPT2/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_REPEAT_OGTT_D102_ATTEMPT1/aggregate.json",
+      "sha256": "260e879aa2b6567ebdb9d44567e0f0efcd3fcfdc2f232afa80e019dc412d67f4",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_REPEAT_OGTT_D102_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "BRAN_TASK_BALANCE_D103_ATTEMPT1/aggregate.json",
+      "sha256": "5dbd501973a887d9b90d56cbe9ca7f78c343eef222df833fae2e1b7f256eec42",
+      "tables": [
+        "supp_exploratory_series.csv"
+      ],
+      "workspace_path": "BRAN_TASK_BALANCE_D103_ATTEMPT1/aggregate.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "Figure2_current_plot_values_and_receipt.json",
+      "sha256": "ff58c485fc018af58b82dfb719e07dccfe25d72d808ac77231a3c29ad2044147",
+      "tables": [
+        "fig2_c_family_mean.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/Figure2_current_plot_values_and_receipt.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "Figure2_locked_condition_source_data.json",
+      "sha256": "bee395cd585d47b389194a0fa1ee7e0d38a161427fdcbe4a3d291cf2edce5c1b",
+      "tables": [
+        "cbc_b_retina_age_paired_difference.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/Figure2_locked_condition_source_data.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "Figure3_whole_CBC_aggregate_MAE.tsv",
+      "sha256": "c148a7ad20d5b41fb2af8465b0823ff96ded133c1ab5d0ec52c40468de72ceef",
+      "tables": [
+        "cbc_b_mae.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/Figure3_whole_CBC_aggregate_MAE.tsv",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "Figure5_current_source_binding_and_values.json",
+      "sha256": "11079743db4b2d04ecc5f6926f3f3f8983e160c25ca5f3db6c029963ee653d19",
+      "tables": [
+        "external_d_hirid_hemoglobin_mae.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/Figure5_current_source_binding_and_values.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "cbc_fig4_source_data.json",
+      "sha256": "922e14361bcd45d681b95c523fd06f20cb70d08b1b5ae4cbf289c23e7b9100f8",
+      "tables": [
+        "cbc_b_reference_intervals.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/cbc_fig4_source_data.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "cbc_ridge_comparators_ed4_source_data.json",
+      "sha256": "65b671b833f9036de0a433cda2df196c5d1f1282fc58d227a19f8261a63aa116",
+      "tables": [
+        "cbc_ed_a_mae_relative_to_median.csv",
+        "cbc_ed_b_bran_without_retina_minus_ridge.csv",
+        "cbc_ed_c_low_hemoglobin.csv",
+        "cbc_ed_d_downstream_macro_auroc.csv",
+        "cbc_ed_e_bran_minus_ridge_retinal.csv",
+        "cbc_ed_f_low_hemoglobin_auroc.csv",
+        "cbc_ed_g_downstream_four_arms.csv",
+        "cbc_ed_h_calibration_low_hemoglobin.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/cbc_ridge_comparators_ed4_source_data.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "core_claims.json",
+      "sha256": "9e6564ca6aec31e6ac50c0b2869de48f52c7c8ecf46dbc59f4e6757794a28030",
+      "tables": [
+        "ed2_paired_auroc_difference.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/core_claims.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "missing_and_external_fig5_source_data.json",
+      "sha256": "da33dc7b8441b6a5cda4dc8b18cf228343fbfbd78c318a08e635b9044ae74e1f",
+      "tables": [
+        "ed2_paired_auroc_difference.csv",
+        "external_b_knhanes_macro_auroc.csv",
+        "external_c_inspire_mortality_auroc.csv",
+        "external_d_hirid_hemoglobin_mae.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/missing_and_external_fig5_source_data.json",
+      "verified_at_sync": true
+    },
+    {
+      "source_file": "modality_contribution_a3_aggregate.json",
+      "sha256": "b8b332d9b5659049dfdd8ce9dd5d33cf260334a03a263f7de5665ecc3e8bc783",
+      "tables": [
+        "fig2_b_condition_auroc.csv",
+        "fig2_b_macro_gain_table.csv",
+        "fig2_c_condition_difference.csv",
+        "fig2_text_macro_auroc_by_input.csv"
+      ],
+      "workspace_path": "BRAN_FIGURES_FINAL_2026-12-12/aggregates/modality_contribution_a3_aggregate.json",
+      "verified_at_sync": true
+    }
+  ]
+}

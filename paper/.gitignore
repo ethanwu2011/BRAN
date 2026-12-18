@@ -1,0 +1,15 @@
+# The root .gitignore blocks every CSV and SVG file. The disclosure-safe
+# aggregate source data tables, the number ledger of the manuscript and the
+# Font Awesome icons below are reviewed release files, so they are allowed here
+# and nowhere else.
+!source_data/*.csv
+!ledger/*.csv
+!icons/svg/*.svg
+
+# Built figures, previews and logs stay local.
+output/
+
+# Licensed BioRender exports and cut-outs stay local. They are never released.
+icons/biorender/anatomy/
+icons/biorender/exports/
+icons/biorender/people/

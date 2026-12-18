@@ -1,0 +1,11 @@
+# Synced files keep their exact bytes so their hashes match SYNC_MANIFEST.json
+# in every clone. Some source data tables use CRLF line endings.
+source_data/*.csv -text
+icons/** -text
+extract/*.py -text
+ledger/* -text
+palette/*.py -text
+fig*/* -text
+ed*/* -text
+bran_pptx.py -text
+rebuild_all.sh -text

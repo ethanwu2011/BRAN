@@ -1,0 +1,2 @@
+model,auroc,arm_key,readout,n_conditions,bootstrap_draws,bootstrap_seed,source_file,source_key,source_sha256
+BRAN embedding,0.695379772395968,bran_combined_state,tuned_logistic,26,1000,91501,BRAN_OVERNIGHT_2026-10-01/native_vs_fm/runs/execute_attempt3/aggregate.json,results/absolute/macro/arms/bran_combined_state/auroc,84b4a0b40228d2aa794c33af695ffa8a8b469e8d305b0b9e59a8e816c5a0f12f

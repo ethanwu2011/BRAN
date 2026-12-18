@@ -1,0 +1,458 @@
+wrote <workspace>/BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.28.csv with 614 rows
+match: {'yes': 550, 'not_applicable': 64}
+source_type: {'aggregate': 278, 'source_csv': 196, 'design_fact': 78, 'author_provided': 11, 'code_constant': 51}
+
+439 rules never matched:
+   it aligned the two modalities | two
+   contributed to one of the five folds | five
+   A retinal photograph becomes 384 features | 384
+   make up 43 values | 43
+   BRAN writes a 192-dimensional state | 192
+   BRAN writes a 192-dimensional state | 192
+   BRAN writes a 192-dimensional state | three
+   BRAN writes a 192-dimensional state | 64
+   The three small states show | three
+   Native linear heads give 26 condition logits | 26
+   Native linear heads give 26 condition logits | nine
+   d, Uses of the state in this paper | 26
+   d, Uses of the state in this paper | three
+   the native prediction heads achieved a macro AUROC of 0.703 | 1,000
+   Age remained available in all three input settings | three
+   The retinal-input route achieved AUROCs of 0.676 | 0.676
+   The retinal-input route achieved AUROCs of 0.676 | 0.690
+   The retinal-input route achieved AUROCs of 0.676 | 0.746
+   Adding the score to logistic models containing age and age squared | 0.529
+   Adding the score to logistic models containing age and age squared | 0.671
+   Adding the score to logistic models containing age and age squared | 0.142
+   Adding the score to logistic models containing age and age squared | 0.112
+   Adding the score to logistic models containing age and age squared | 0.173
+   Adding the score to logistic models containing age and age squared | 0.724
+   Adding the score to logistic models containing age and age squared | 0.012
+   Adding the score to logistic models containing age and age squared | 0.002
+   Adding the score to logistic models containing age and age squared | 0.022
+   Adding the score to logistic models containing age and age squared | 0.777
+   Adding the score to logistic models containing age and age squared | 0.015
+   Adding the score to logistic models containing age and age squared | 0.004
+   Adding the score to logistic models containing age and age squared | 0.026
+   Whiskers, paired 95% intervals from 1,000 bootstrap draws of participa | 1,000
+   We tested BRAN under five separate missingness conditions | five
+   We tested BRAN under five separate missingness conditions | 25%
+   We tested BRAN under five separate missingness conditions | 50%
+   We tested BRAN under five separate missingness conditions | 75%
+   with median imputation by 0.011 | 0.011
+   with median imputation by 0.011 | 0.006
+   with median imputation by 0.011 | 0.017
+   with median imputation by 0.011 | 0.013
+   with median imputation by 0.011 | 0.007
+   with median imputation by 0.011 | 0.018
+   BRAN reached a macro AUROC of 0.703, compared with 0.680 | 0.703
+   BRAN reached a macro AUROC of 0.703, compared with 0.680 | 0.680
+   BRAN reached a macro AUROC of 0.703, compared with 0.680 | 0.695
+   BRAN reached a macro AUROC of 0.703, compared with 0.680 | 0.687
+   BRAN reached a macro AUROC of 0.703, compared with 0.680 | 0.701
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.023
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.015
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.031
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.007
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.002
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.013
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.016
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.010
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.022
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.001
+   The paired differences (Source Data), BRAN minus comparator in the sam | -0.004
+   The paired differences (Source Data), BRAN minus comparator in the sam | 0.007
+   with 0%, 25%, 50% or 75% of clinical fields removed at random | 0%
+   with 0%, 25%, 50% or 75% of clinical fields removed at random | 25%
+   with 0%, 25%, 50% or 75% of clinical fields removed at random | 50%
+   with 0%, 25%, 50% or 75% of clinical fields removed at random | 75%
+   with 0%, 25%, 50% or 75% of clinical fields removed at random | four
+   Whiskers on BRAN, 95% intervals from 1,000 bootstrap draws | 1,000
+   BRAN minus each comparator in macro AUROC averaged over five patterns | five
+   BRAN minus each comparator in macro AUROC averaged over five patterns | 25%
+   BRAN minus each comparator in macro AUROC averaged over five patterns | 50%
+   BRAN minus each comparator in macro AUROC averaged over five patterns | 75%
+   set apart from the three descriptive contrasts | three
+   Late fusion led BRAN when the retina was removed | -0.012
+   Late fusion led BRAN when the retina was removed | -0.016
+   Late fusion led BRAN when the retina was removed | -0.007
+   the combined BRAN embedding achieved a macro AUROC of 0.695 | five
+   the combined BRAN embedding achieved a macro AUROC of 0.695 | 0.641
+   the combined BRAN embedding achieved a macro AUROC of 0.695 | 0.644
+   scored above BRAN's retinal-only embedding (Extended Data Figs. | 0.013
+   scored above BRAN's retinal-only embedding (Extended Data Figs. | 0.030
+   scored above BRAN's retinal-only embedding (0.623) | 0.018
+   scored above BRAN's retinal-only embedding (0.623) | 0.011
+   scored above BRAN's retinal-only embedding (0.623) | 0.026
+   scored above BRAN's retinal-only embedding (0.623) | 0.016
+   scored above BRAN's retinal-only embedding (0.623) | 0.009
+   scored above BRAN's retinal-only embedding (0.623) | 0.024
+   scored above BRAN's retinal-only embedding (0.623) | 0.021
+   scored above BRAN's retinal-only embedding (0.623) | 0.013
+   scored above BRAN's retinal-only embedding (0.623) | 0.030
+   exceeded the full-feature combined VisionFM model by 0.027 | 0.027
+   exceeded the full-feature combined VisionFM model by 0.027 | 0.018
+   exceeded the full-feature combined VisionFM model by 0.027 | 0.036
+   Paired gains of BRAN over the foundation models ranged from 0.032 | 0.032
+   Paired gains of BRAN over the foundation models ranged from 0.032 | 0.056
+   Bars start at 0.50, the AUROC expected from random ranking | 0.50
+   c, Macro AUROC by condition family for BRAN, the three image | three
+   In eye conditions the image models scored 0.717 | 0.717
+   In eye conditions the image models scored 0.717 | 0.719
+   In eye conditions the image models scored 0.717 | 0.703
+   In eye conditions the image models scored 0.717 | 0.724
+   In eye conditions the image models scored 0.717 | 0.621
+   In eye conditions the image models scored 0.717 | 0.628
+   In eye conditions the image models scored 0.717 | 0.727
+   Error bars in a and c show marginal 95% intervals from 1,000 | 1,000
+   Among 1,883 AI-READI participants with complete CBC | 1,883
+   Mean absolute error (MAE) was 0.925 g/dL | 2.656
+   Mean absolute error (MAE) was 0.925 g/dL | 2.562
+   Mean absolute error (MAE) was 0.925 g/dL | 2.751
+   Mean absolute error (MAE) was 0.925 g/dL | 1.270
+   Mean absolute error (MAE) was 0.925 g/dL | 1.219
+   Mean absolute error (MAE) was 0.925 g/dL | 1.324
+   Mean absolute error (MAE) was 0.925 g/dL | 48.312
+   Mean absolute error (MAE) was 0.925 g/dL | 46.464
+   Mean absolute error (MAE) was 0.925 g/dL | 50.056
+   Correlations between estimated and measured values were highest for he | 0.516
+   Correlations between estimated and measured values were highest for he | 0.587
+   Correlations between estimated and measured values were highest for he | 0.517
+   Correlations between estimated and measured values were highest for he | 0.483
+   Correlations between estimated and measured values were highest for he | 0.547
+   Correlations between estimated and measured values were highest for he | 0.228
+   Correlations between estimated and measured values were highest for he | 0.319
+   Ridge regression given the same clinical values, 64 retinal components | 64
+   Ridge regression given the same clinical values, 64 retinal components | 0.574
+   Ridge regression given the same clinical values, 64 retinal components | 0.547
+   Ridge regression given the same clinical values, 64 retinal components | 0.453
+   Ridge regression given the same clinical values, 64 retinal components | 0.452
+   Ridge regression given the same clinical values, 64 retinal components | six
+   Mean estimates rose with measured hemoglobin across seven bands | 12.920
+   Mean estimates rose with measured hemoglobin across seven bands | 10.306
+   Mean estimates rose with measured hemoglobin across seven bands | 14.852
+   Mean estimates rose with measured hemoglobin across seven bands | 16.680
+   so the lowest band was overestimated by 2.614 | four
+   in at least 1,880 AI-READI development participants with a complete CB | 1,000
+   one reference interval applies to women and men for the other six valu | six
+   The dashed gray line at 1 marks the training median | 1
+   c, Pearson correlation between measured and estimated values | 64
+   Error bars, 95% CI from 1,000 paired bootstrap draws of participants w | 1,000
+   d, Mean estimated against mean measured hemoglobin | 64
+   the lower reference limit for women (12 g/dL) | 12
+   Estimates in the four lowest bands sit above | four
+   Estimates in the four lowest bands sit above | three
+   the 95% CI of the mean difference between estimated and measured hemog | 1,000
+   adding the retina changed hemoglobin MAE by | -0.0343
+   adding the retina changed hemoglobin MAE by | -0.0755
+   adding the retina changed hemoglobin MAE by | 0.0055
+   The gain in referral net benefit from adding the retina | 0.10
+   The gain in referral net benefit from adding the retina | 0.007
+   The gain in referral net benefit from adding the retina | 0.001
+   The gain in referral net benefit from adding the retina | 0.014
+   The gain in referral net benefit from adding the retina | -0.0143
+   The gain in referral net benefit from adding the retina | -0.0304
+   The gain in referral net benefit from adding the retina | -0.0003
+   The gain in referral net benefit from adding the retina | 0.0078
+   The gain in referral net benefit from adding the retina | -0.0069
+   The gain in referral net benefit from adding the retina | 0.0238
+   The gain in referral net benefit from adding the retina | five
+   The corresponding networks contained six, four and four | six
+   The corresponding networks contained six, four and four | four
+   The corresponding networks contained six, four and four | four
+   The heavy black curve marks digestive problems and obesity | -0.506
+   The heavy black curve marks digestive problems and obesity | 0.011
+   The heavy black curve marks digestive problems and obesity | 0.518
+   The heavy black curve marks digestive problems and obesity | 0.003
+   The heavy black curve marks digestive problems and obesity | 1.032
+   did not clearly improve recovery of the group labels (log-loss reducti | 0.1551
+   did not clearly improve recovery of the group labels (log-loss reducti | -0.0279
+   did not clearly improve recovery of the group labels (log-loss reducti | 0.3297
+   The raw-profile association decreased from 4.40% | 4.40%
+   The raw-profile association decreased from 4.40% | 1.14%
+   The raw-profile association decreased from 4.40% | -1.50
+   The raw-profile association decreased from 4.40% | 3.84%
+   In NHANES 1999–2004 participants aged 40–79 years | 40
+   In NHANES 1999–2004 participants aged 40–79 years | 79
+   a, Profiles of 25 conditions in AI-READI development participants unde | 25
+   a, Profiles of 25 conditions in AI-READI development participants unde | three
+   Gray lines link each profile to its three most similar profiles | three
+   Gray lines link each profile to its three most similar profiles | two
+   No pair lost similarity, and all eight pairs tested after | eight
+   b, Exploratory groups among participants with obesity, built from 33 b | 33
+   The grouping failed its stability requirement (median adjusted Rand in | 0.6561
+   The grouping failed its stability requirement (median adjusted Rand in | 0.75
+   conditional 98.75% intervals, for the BRAN profile | 98.75%
+   The second pair of points adds platelet count | 4,416
+   d, All-cause mortality per SD of distance from a healthy reference | 19
+   Points, 100 × (hazard ratio − 1) | 100
+   Points, 100 × (hazard ratio − 1) | 1
+   Raw laboratory distance alone gave +37.3% | 37.3%
+   Raw laboratory distance alone gave +37.3% | 31.4
+   Raw laboratory distance alone gave +37.3% | 43.4
+   Raw laboratory distance alone gave +37.3% | 1.632
+   Raw laboratory distance alone gave +37.3% | 1.541
+   AI-READI and six single-modality sources | six
+   Across seven self-reported diagnoses, macro AUROC was 0.731 | half
+   This exceeded context alone, which achieved 0.869 | 0.869
+   This exceeded context alone, which achieved 0.869 | 0.073
+   This exceeded context alone, which achieved 0.869 | 0.034
+   This exceeded context alone, which achieved 0.869 | 0.116
+   Raw blood measurements combined with context also performed well | 0.930
+   When 75% of clinical fields were removed, macro AUROC fell to 0.667 | 75%
+   When 75% of clinical fields were removed, macro AUROC fell to 0.667 | 0.667
+   This robustness held across external populations | 0.731
+   This robustness held across external populations | seven
+   This robustness held across external populations | three
+   This robustness held across external populations | 0.942
+   over up to 20 years of follow-up | 20
+   over up to 20 years of follow-up | 19
+   Thirty-three come from blood tests | thirty-three
+   Thirty-three come from blood tests | nine
+   for eight epochs on 115,273 images | eight
+   (dr_unified_v2, 92,501 images) | 92,501
+   Each photograph was encoded at 224 pixels | 224
+   and the remaining ten conditions | ten
+   for the three conditions detected from the retina alone | three
+   RETFound-Green (v0.1 weights, 392 pixels) | 392
+   RETFound-Green (v0.1 weights, 392 pixels) | 256
+   RETFound-Green (v0.1 weights, 392 pixels) | 384
+   RETFound-Green (v0.1 weights, 392 pixels) | 224
+   RETFound-Green (v0.1 weights, 392 pixels) | four
+   RETFound-Green (v0.1 weights, 392 pixels) | 3,072
+   Labrador received up to 31 laboratory values | 1,024
+   Raw clinical values with age pass through no encoder trained on labels | 0.004
+   For hemoglobin we also compared the mean estimate with the mean measur | seven
+   For hemoglobin we also compared the mean estimate with the mean measur | 11
+   For hemoglobin we also compared the mean estimate with the mean measur | 1
+   For hemoglobin we also compared the mean estimate with the mean measur | 11
+   For hemoglobin we also compared the mean estimate with the mean measur | 16
+   For hemoglobin we also compared the mean estimate with the mean measur | 16
+   Each held-out fold was split into calibration and scoring halves | half
+   Each held-out fold was split into calibration and scoring halves | half
+   Each held-out fold was split into calibration and scoring halves | 20
+   We also scored the five-fold ensemble and the single deployed checkpoi | five
+   The single deployed model was the fold-0 model | fold-0
+   On the official test, net benefit was assessed for the fold-0 model | fold-0
+   On the official test, net benefit was assessed for the fold-0 model | five
+   Extended Data Fig. 3f reports the AUROC of estimated hemoglobin | 12
+   Histogram gradient boosting handled missing values natively | 64
+   Multiple imputation by chained equations produced five imputations | five
+   Fewer than 20 participants abstained under any pattern | 20
+   the similarity of two conditions is the cosine | two
+   In each setting we linked every profile to its three most similar | three
+   We also tested eight pairs chosen after the networks were seen | 300
+   Eligible participants were aged 20 to 79 | 20
+   Eligible participants were aged 20 to 79 | 79
+   Eligible participants were aged 20 to 79 | two
+   Eligible participants were aged 20 to 79 | ten
+   Eligible participants were aged 20 to 79 | 30%
+   A post hoc analysis added platelet count, albumin and bilirubin | 4,416
+   The healthy reference was KNHANES 2022 adults aged 40 to 79 | 18.5
+   The healthy reference was KNHANES 2022 adults aged 40 to 79 | 30
+   The healthy reference was KNHANES 2022 adults aged 40 to 79 | 1,500
+   computed on the ten principal components that explained 99% | ten
+   computed on the ten principal components that explained 99% | 99%
+   so these three cycles were not used to train it | three
+   discovery cycles (at least 15,900 people analyzed) | 15,900
+   two-member Holm family | two
+   Readouts were fitted in at least 10,620 adults | 10,620
+   Readouts were fitted in at least 10,620 adults | 5,600
+   Using the fold-0 state, we fitted three logistic readouts | three
+   The two studies used different admissions | two
+   Completion, KNHANES and condition-pair intervals required at least 900 | 900
+   The liver analysis used a four-test Holm family | four
+   The liver analysis used a four-test Holm family | 98.75%
+   The liver analysis used a four-test Holm family | four
+   The foundation-model comparison and mortality analyses used Python | 3.12.4
+   The foundation-model comparison and mortality analyses used Python | 2.12.1
+   The foundation-model comparison and mortality analyses used Python | 2.5.0
+   The foundation-model comparison and mortality analyses used Python | 1.18.0
+   The foundation-model comparison and mortality analyses used Python | 1.8.0
+   The foundation-model comparison and mortality analyses used Python | 1.0.27
+   The foundation-model comparison and mortality analyses used Python | 2.21.0
+   the scripts that rebuild and check all ten figures | ten
+   The slate horizontal line marks the BRAN embedding (0.695) | 0.695
+   Bars start at 0.50 (chance) | 0.50
+   Raw clinical values with age reached 0.691 | 0.691
+   Raw clinical values with age reached 0.691 | 0.682
+   Raw clinical values with age reached 0.691 | 0.701
+   Raw clinical values with age reached 0.691 | -0.001
+   Raw clinical values with age reached 0.691 | -0.008
+   Raw clinical values with age reached 0.691 | 0.007
+   scored above BRAN's retinal-only embedding (0.623) | 0.623
+   Whiskers, marginal 95% intervals from 1,000 participant bootstrap draw | 1,000
+   b, Paired difference in macro AUROC over 26 conditions for BRAN's nati | 26
+   VisionFM last-four-layer features reduced to 64 | four
+   VisionFM last-four-layer features reduced to 64 | 64
+   VisionFM last-four-layer features reduced to 64 | two
+   Missing-field rows use the native heads averaged over five removal pat | five
+   c, Hemoglobin MAE below 12 g/dL with paired differences | 12
+   e, BRAN minus ridge models given the same inputs plus 64 | 64
+   g, Four arms of d | four
+   Black error bars (d, f and g) and horizontal lines, 95% intervals from | 1,000
+   The AUROC bars in d, f and g show the same three settings | three
+   AUROC bars start at 0.5 (chance) | 0.5
+   Dashed lines in h, a calibration slope of 1 | 1
+   At least 1,880 development participants, five-fold cross-validated | 1,880
+   At least 1,880 development participants, five-fold cross-validated | five
+   At least 1,880 development participants, five-fold cross-validated | 160
+   At least 1,880 development participants, five-fold cross-validated | 12
+   for six of nine values with the retina and age alone | 12
+   b, KNHANES primary endpoint, macro AUROC for seven | seven
+   b, KNHANES primary endpoint, macro AUROC for seven | 5,600
+   b, KNHANES primary endpoint, macro AUROC for seven | 50%
+   The prespecified noninferiority margin for BRAN minus gradient boostin | -0.010
+   Holm-adjusted one-sided P = 0.400 and 0.084 | 0.400
+   Holm-adjusted one-sided P = 0.400 and 0.084 | 0.084
+   had a bias of +2.31 g/dL and 40.6% coverage | 8,960
+   had a bias of +2.31 g/dL and 40.6% coverage | 2.31
+   had a bias of +2.31 g/dL and 40.6% coverage | 40.6%
+   had a bias of +2.31 g/dL and 40.6% coverage | 90%
+   had a bias of +2.31 g/dL and 40.6% coverage | 39.5
+   had a bias of +2.31 g/dL and 40.6% coverage | 41.6%
+   A separate study fitted ridge readouts locally on admissions | 60%
+   A separate study fitted ridge readouts locally on admissions | 20%
+   A separate study fitted ridge readouts locally on admissions | 20%
+   The two studies use different admissions | two
+   Numbers in the bars are the estimates, rounded to three decimals | three
+   Whiskers, 95% intervals from 1,000 bootstrap draws, of primary samplin | 1,000
+   which in c are adjusted for the two comparisons | two
+   AUROC bars start at 0.5, which is chance | 0.5
+   each source contributed to fold 0 in the final training stage | fold 0
+   with whiskers showing marginal paired 95% intervals from 1,000 | 1,000
+   One-sided tests of the family means were Holm-adjusted across 12 tests | 12
+   With the retina removed, no paired interval showed BRAN ahead | -0.012
+   With the retina removed, no paired interval showed BRAN ahead | -0.016
+   With the retina removed, no paired interval showed BRAN ahead | -0.007
+   With VisionFM reduced to 64 principal components | 64
+   With VisionFM reduced to 64 principal components | 0.697
+   With VisionFM reduced to 64 principal components | -0.002
+   With VisionFM reduced to 64 principal components | -0.009
+   With VisionFM reduced to 64 principal components | 0.005
+   single deployed model, a sensitivity analysis | -0.0343
+   single deployed model, a sensitivity analysis | -0.0755
+   single deployed model, a sensitivity analysis | 0.0055
+   The first pair uses 4,506 participants | 4,506
+   The second pair adds platelet count, albumin and bilirubin | 4,416
+   The second pair adds platelet count, albumin and bilirubin | 6.40%
+   The second pair adds platelet count, albumin and bilirubin | 4.40%
+   Without retinal images, the frozen representation performed like raw-m | 0.731
+   Without retinal images, the frozen representation performed like raw-m | 0.942
+   Paired AI-READI updates showed both modalities in three of every five  | three
+   Paired AI-READI updates showed both modalities in three of every five  | five
+   Paired AI-READI updates showed both modalities in three of every five  | two
+   Paired AI-READI updates showed both modalities in three of every five  | five
+   Paired AI-READI updates showed both modalities in three of every five  | 10%
+   and the gains from adding the retinal score were | four
+   used fixed settings (200 iterations | 200
+   used fixed settings (200 iterations | 0.05
+   used fixed settings (200 iterations | 15
+   Logistic penalties were chosen from 0.01, 0.1, 1 and 10 | 0.01
+   Logistic penalties were chosen from 0.01, 0.1, 1 and 10 | 0.1
+   Logistic penalties were chosen from 0.01, 0.1, 1 and 10 | 1
+   Logistic penalties were chosen from 0.01, 0.1, 1 and 10 | 10
+   ridge readouts used a fixed penalty of 100 | 100
+   Official test-split intervals used 2,000 person-level bootstrap draws | 2,000
+   adding the retina changed hemoglobin MAE by | -0.0615
+   adding the retina changed hemoglobin MAE by | -0.0979
+   adding the retina changed hemoglobin MAE by | -0.0275
+   did not clearly improve recovery of the group labels from raw clinical | 0.1696
+   did not clearly improve recovery of the group labels from raw clinical | -0.0529
+   did not clearly improve recovery of the group labels from raw clinical | 0.3912
+   or from age, BMI, glucose and HbA1c (secondary, 0.1551 | 0.1551
+   or from age, BMI, glucose and HbA1c (secondary, 0.1551 | -0.0279
+   or from age, BMI, glucose and HbA1c (secondary, 0.1551 | 0.3297
+   In every batch, each reported age was made unknown with a probability  | 10%
+   In every batch, each reported age was made unknown with a probability  | five
+   In every batch, each reported age was made unknown with a probability  | 10%
+   The contrast for raw clinical values was the prespecified primary and  | two
+   A post hoc analysis, specified after the liver result was known | three
+   Before it, we had estimated associations of BRAN-derived profiles with | 12
+   Before it, we had estimated associations of BRAN-derived profiles with | 23
+   Each of the 23 analyses had a written protocol with a multiplicity cor | 23
+   further NHANES and KNHANES questions stopped before any estimate | three
+   its four-test Holm correction applies to that analysis only | four
+   of these analyses, on tiredness, grip strength and symbol coding, is i | six
+   The selection code kept the first operation of each person | 6
+   Intervals for detection, the foundation-model comparisons | 900
+   The Local fit rows thus cover only part of the admissions | two
+   reached similar or lower error for seven of nine values | seven
+   The two extended coefficients and the two paired changes formed a sepa | two
+   Applied with the original adjustment set to all 4,506 participants | 4,506
+   Applied with the original adjustment set to all 4,506 participants | 6.08%
+   Applied with the original adjustment set to all 4,506 participants | 2.62%
+   Before it, we had estimated associations of BRAN-derived profiles, fro | fold-4
+   Before it, we had estimated associations of BRAN-derived profiles, fro | fold-0
+   further survey questions, one in NHANES and one in KNHANES, stopped be | Two
+   Each of the 23 analyses had a written protocol. | 23
+   reported Holm-adjusted P values within their own family of | Eighteen
+   reported Holm-adjusted P values within their own family of | two
+   reported Holm-adjusted P values within their own family of | eight
+   reported Holm-adjusted P values within their own family of | three
+   reported Holm-adjusted P values within their own family of | two
+   A post hoc Holm correction across 48 positions | two
+   A post hoc Holm correction across 48 positions | five
+   symbol coding, is in the code release beside the liver code | six
+   A recorded age that was a multiple of five entered as an interval | five
+   A recorded age that was a multiple of five entered as an interval | 2.5
+   A recorded age that was a multiple of five entered as an interval | 2.4
+   had mean continuous glucose monitoring values that did not follow BMI | 138.58
+   had mean continuous glucose monitoring values that did not follow BMI | 35.16
+   had mean continuous glucose monitoring values that did not follow BMI | 133.82
+   had mean continuous glucose monitoring values that did not follow BMI | 38.50
+   label efficiency at the prespecified 250 labels | 250
+   We kept the first operation of each person and excluded the person | 6
+   Large points are family means with paired 95% intervals from 1,000 | 1,000
+   Whiskers on BRAN are 95% intervals from 1,000 bootstrap draws | 1,000
+   BRAN minus each comparator, averaged over five patterns | five
+   BRAN minus each comparator, averaged over five patterns | 25%
+   BRAN minus each comparator, averaged over five patterns | 50%
+   BRAN minus each comparator, averaged over five patterns | 75%
+   Bars start at 0.50, the AUROC of random ranking | 0.50
+   Error bars, 95% intervals from 1,000 participant bootstrap draws | 1,000
+   Error bars, 95% intervals from 1,000 paired bootstrap draws of partici | 1,000
+   Lines link each profile to its three most similar profiles | three
+   c, Percent difference in geometric mean liver stiffness per discovery  | 98.75%
+   The slate line marks the BRAN embedding (0.695) | 0.695
+   Whiskers, 95% intervals from 1,000 participant bootstrap draws | 1,000
+   the last two chosen after the results were seen | two
+   Error bars, 95% intervals from 1,000 paired bootstrap draws of partici | 1,000
+   Error bars, 95% intervals from 1,000 paired bootstrap draws of partici | 1,880
+   Error bars, 95% intervals from 1,000 paired bootstrap draws of partici | 160
+   Error bars, 95% intervals from 1,000 paired bootstrap draws of partici | 12
+   b, KNHANES, macro AUROC for seven self-reported diagnoses | 5,600
+   b, KNHANES, macro AUROC for seven self-reported diagnoses | 50%
+   so the two are not paired | two
+   Upper plots show estimates and lower plots paired differences, BRAN mi | 1,000
+   Upper plots show estimates and lower plots paired differences, BRAN mi | two
+   combined models reduced to 64 principal components scored slightly abo | 64
+   BRAN had the highest macro AUROC point estimate among the five evaluat | 50%
+   With the retina removed, BRAN performed at the same level as gradient  | 0.002
+   With the retina removed, BRAN performed at the same level as gradient  | -0.005
+   With the retina removed, BRAN performed at the same level as gradient  | 0.009
+   With the retina removed, BRAN performed at the same level as gradient  | 0.005
+   With the retina removed, BRAN performed at the same level as gradient  | -0.001
+   With the retina removed, BRAN performed at the same level as gradient  | 0.011
+   With the retina removed, BRAN performed at the same level as gradient  | -0.004
+   With the retina removed, BRAN performed at the same level as gradient  | -0.008
+   With the retina removed, BRAN performed at the same level as gradient  | 0.002
+   We had set a median adjusted Rand index of at least 0.75 over 20 resam | 0.75
+   We had set a median adjusted Rand index of at least 0.75 over 20 resam | 20
+   averaged over the five missingness patterns, BRAN exceeded the prespec | five
+   Against ridge regression given the same inputs, with the retina as 64  | 64
+   Against ridge regression given the same inputs, with the retina as 64  | five
+
+ROWS WITH match = no
+
+UNSOURCED
+
+DOUBLE ROUNDING RISKS
+
+PRINTED DIFFERENCE NOT EQUAL TO THE DIFFERENCE OF PRINTED COMPONENTS
+  Digestive problems and obesity cosine increase (Methods state that differences were computed before rounding): 0.011 minus -0.506 gives 0.517, text prints 0.518
+  INSPIRE primary, blood tests with context (Methods state that differences were computed before rounding): 0.942 minus 0.930 gives 0.012, text prints 0.013
+  2 differ, all covered by the Methods sentence 'Differences were computed before rounding.', 0 without it
+  15 arithmetic checks name numbers this manuscript does not print and were skipped
+
+DISAGREEMENTS

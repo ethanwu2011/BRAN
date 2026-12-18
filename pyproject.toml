@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bran-r7-source"
+version = "1.0.6"
+description = "BRAN, a unified patient representation from incomplete blood, retinal and clinical data, with the code behind its paper"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6"]
+
+[project.optional-dependencies]
+test = ["numpy>=1.26", "matplotlib>=3.8", "scikit-learn>=1.4"]
+figures = ["matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/ethanwu2011/BRAN"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["bran_r7_release"]
+py-modules = [
+  "bran_multisource_age_v2",
+  "bran_multisource_anchored_model_v3",
+  "bran_multisource_model_v2",
+  "bran_patient_state_anchor_v2",
+  "bran_patient_state_prototype_v1",
+  "bran_robust_clinical_r7",
+]

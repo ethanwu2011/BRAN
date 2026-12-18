@@ -1,0 +1,6 @@
+model,Retina,Clinical,Either or both,Built-in condition and blood count outputs,Encoder trained with condition labels
+BRAN,Yes,Yes,Yes,Yes,Yes
+RETFound-Green,Yes,No,No,No,No
+DINOv3,Yes,No,No,No,No
+VisionFM,Yes,No,No,No,No
+Labrador,No,Yes,No,No,No

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software version when you use the code. Citation details for the paper will be added when they are available."
+title: "BRAN patient representation and reproducibility tools"
+type: software
+version: 1.0.6
+date-released: 2026-12-18
+authors:
+  - given-names: Ethan
+    family-names: Wu
+repository-code: "https://github.com/ethanwu2011/BRAN"
+url: "https://github.com/ethanwu2011/BRAN"
+license: MIT

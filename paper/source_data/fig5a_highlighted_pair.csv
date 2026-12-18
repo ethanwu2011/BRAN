@@ -1,0 +1,2 @@
+network,source,target,cosine_change,simultaneous95_low,simultaneous95_high,adjusted_bootstrap_tail,cosine_clinical,cosine_combined,bootstrap_draws,source_code,target_code,source_file,source_key,source_sha256
+both,Digestive problems,Obesity,0.5175362440712162,0.00278287613707362,1.0322896120053588,0.04595404595404595,-0.5061649114385925,0.01137133263262367,1000,mhoccur_gi,mhoccur_obs,BRAN_FIGURE6_PAIRED_2026-10-24/RUN_ATTEMPT1/aggregate.json,pairs/298,8bb48e9b8c18020940d5023a25655748232e6eed4a61d0464a90e46a06c13fe8

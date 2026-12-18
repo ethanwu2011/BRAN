@@ -1,0 +1,68 @@
+{
+  "schema": "bran-source-only-release-manifest-v1",
+  "release": "BRAN_CODE_RELEASE_2026-10-01_v1",
+  "source_snapshot": "core architecture files copied without modification; import facade authored for this release",
+  "implementation_provenance": {
+    "variant": "retained R7 model implementation",
+    "parent_architecture": "BRANMultisourceAnchoredModelV3",
+    "clinical_input_map": "3 * asinh(x / 3) after sanitization and before both inherited clinical encoder paths",
+    "unchanged_contracts": [
+      "observation masks",
+      "typed-age input",
+      "target heads",
+      "192-dimensional state interface"
+    ],
+    "weights_included": false,
+    "synthetic_index_maps_are_clinical_mappings": false
+  },
+  "files": [
+    {
+      "path": "src/bran_multisource_age_v2.py",
+      "source_basename": "bran_multisource_age_v2.py",
+      "sha256": "57a4aa7a732e07f53a1f0a2c46672cf16edf86848034b9af183fb0d37e90e314"
+    },
+    {
+      "path": "src/bran_multisource_anchored_model_v3.py",
+      "source_basename": "bran_multisource_anchored_model_v3.py",
+      "sha256": "0f993cb5d22d10410060c822bde737ce46fceb565f471a2340fcf45a1edb0ad9"
+    },
+    {
+      "path": "src/bran_multisource_model_v2.py",
+      "source_basename": "bran_multisource_model_v2.py",
+      "sha256": "b78daf7e199b0de8c5576c77e0068816ea38831e1da3eac7973d1a541589441e"
+    },
+    {
+      "path": "src/bran_patient_state_anchor_v2.py",
+      "source_basename": "bran_patient_state_anchor_v2.py",
+      "sha256": "df4819a7ae546b3faf7074847a950eb6139748eb9103af87b786e1733431eb22"
+    },
+    {
+      "path": "src/bran_patient_state_prototype_v1.py",
+      "source_basename": "bran_patient_state_prototype_v1.py",
+      "sha256": "3268f096a042db194c7ea50fd3c8b277209267cb12d85803e00dcda178436ecf"
+    },
+    {
+      "path": "src/bran_robust_clinical_r7.py",
+      "source_basename": "bran_robust_clinical_r7.py",
+      "sha256": "242b6cdce7c55fc3f34a52875ab9bb4ad1b3f8370f6106f0e1296d5851faf3ce"
+    },
+    {
+      "path": "src/bran_r7_release/__init__.py",
+      "source_basename": "bran_r7_release/__init__.py",
+      "sha256": "dee6418da75abd823a57a6e5a9ed43091a2eac197df2b4cf0501a833ae5a218b",
+      "category": "public_import_facade"
+    }
+  ],
+  "includes_patient_data": false,
+  "includes_checkpoints_or_weights": false,
+  "includes_private_paths": false,
+  "includes_source_runner": false,
+  "manifest_scope": "Core architecture snapshot only. Research source and new helpers have separate release records.",
+  "includes_synthetic_tests": true,
+  "includes_generated_tensor_example": true,
+  "wheel_build_verified": true,
+  "license_granted": true,
+  "license": "MIT",
+  "publication_scope": "The files listed here are code. This release also distributes disclosure-safe aggregate figure source data in paper/source_data and the number ledger of the manuscript in paper/ledger. Patient-derived artifacts are excluded. Owner confirmed ownership and requested open source.",
+  "uploaded": true
+}

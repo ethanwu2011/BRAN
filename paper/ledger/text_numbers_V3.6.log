@@ -1,0 +1,90 @@
+wrote <workspace>/BRAN_FIGURES_FINAL_2026-12-12/ledger/text_numbers_V3.6.csv with 844 rows
+match: {'yes': 766, 'not_applicable': 78}
+source_type: {'aggregate': 381, 'source_csv': 238, 'design_fact': 113, 'author_provided': 9, 'code_constant': 103}
+
+60 rules never matched:
+   contributed to one of the five folds | five
+   Adding the score to logistic models containing age and age squared | 0.142
+   Adding the score to logistic models containing age and age squared | 0.112
+   Adding the score to logistic models containing age and age squared | 0.173
+   Adding the score to logistic models containing age and age squared | 0.012
+   Adding the score to logistic models containing age and age squared | 0.002
+   Adding the score to logistic models containing age and age squared | 0.022
+   Adding the score to logistic models containing age and age squared | 0.015
+   Adding the score to logistic models containing age and age squared | 0.004
+   Adding the score to logistic models containing age and age squared | 0.026
+   Late fusion led BRAN when the retina was removed | -0.012
+   Late fusion led BRAN when the retina was removed | -0.016
+   Late fusion led BRAN when the retina was removed | -0.007
+   Among 1,883 AI-READI participants with complete CBC | 1,883
+   differed in mean continuous glucose monitoring value in a way not orde | 138.58
+   differed in mean continuous glucose monitoring value in a way not orde | 35.16
+   differed in mean continuous glucose monitoring value in a way not orde | 133.82
+   differed in mean continuous glucose monitoring value in a way not orde | 38.50
+   did not clearly improve recovery of the group labels (log-loss reducti | 0.1551
+   did not clearly improve recovery of the group labels (log-loss reducti | -0.0279
+   did not clearly improve recovery of the group labels (log-loss reducti | 0.3297
+   The raw-profile association decreased from 4.40% | 4.40%
+   The raw-profile association decreased from 4.40% | 1.14%
+   The raw-profile association decreased from 4.40% | -1.50
+   The raw-profile association decreased from 4.40% | 3.84%
+   In NHANES 1999–2004 participants aged 40–79 years | 40
+   In NHANES 1999–2004 participants aged 40–79 years | 79
+   The second pair of points adds platelet count | 4,416
+   AI-READI and six single-modality sources | six
+   This exceeded context alone, which achieved 0.869 | 0.869
+   This exceeded context alone, which achieved 0.869 | 0.073
+   This exceeded context alone, which achieved 0.869 | 0.034
+   This exceeded context alone, which achieved 0.869 | 0.116
+   Raw blood measurements combined with context also performed well | 0.930
+   This robustness held across external populations | 0.731
+   This robustness held across external populations | seven
+   This robustness held across external populations | three
+   This robustness held across external populations | 0.942
+   over up to 20 years of follow-up | 20
+   over up to 20 years of follow-up | 19
+   A post hoc analysis added platelet count, albumin and bilirubin | 4,416
+   The two studies used different admissions | two
+   Completion, KNHANES and condition-pair intervals required at least 900 | 900
+   had a bias of +2.31 g/dL and 40.6% coverage | 8,960
+   The two studies use different admissions | two
+   single deployed model, a sensitivity analysis | -0.0343
+   single deployed model, a sensitivity analysis | -0.0755
+   single deployed model, a sensitivity analysis | 0.0055
+   Paired AI-READI updates showed both modalities in three of every five  | five
+   Paired AI-READI updates showed both modalities in three of every five  | 10%
+   and the gains from adding the retinal score were | four
+   Before it, we had estimated associations of BRAN-derived profiles with | 12
+   Before it, we had estimated associations of BRAN-derived profiles with | 23
+   Each of the 23 analyses had a written protocol with a multiplicity cor | 23
+   further NHANES and KNHANES questions stopped before any estimate | three
+   of these analyses, on tiredness, grip strength and symbol coding, is i | six
+   The selection code kept the first operation of each person | 6
+   A post hoc Holm correction across 48 positions | two
+   A post hoc Holm correction across 48 positions | five
+   symbol coding, is in the code release beside the liver code | six
+
+Release commit read with git: 03a0b57c0a65f7dbc23817f966a927dc49b38a50
+
+CLAIMS PRINTED AS WORDS
+  [Methods / Clinical characterization] every :: 30 of 30 :: match yes :: The runners and modules of every analysis in the series are in the code release, beside the liver co
+
+ROWS WITH match = no
+
+UNSOURCED
+
+DOUBLE ROUNDING RISKS
+
+PRINTED DIFFERENCE NOT EQUAL TO THE DIFFERENCE OF PRINTED COMPONENTS
+  Age check, type 2 diabetes (Methods state that differences were computed before rounding): 0.671 minus 0.529 gives 0.142, text prints 0.1419
+  Age check, osteoporosis (Methods state that differences were computed before rounding): 0.724 minus 0.712 gives 0.012, text prints 0.0118
+  Age check, hearing impairment (Methods state that differences were computed before rounding): 0.777 minus 0.761 gives 0.016, text prints 0.0153
+  All-input contrast, median imputation (Methods state that differences were computed before rounding): 0.703 minus 0.695 gives 0.008, text prints 0.007
+  All-input contrast, late fusion (Methods state that differences were computed before rounding): 0.703 minus 0.701 gives 0.002, text prints 0.001
+  Retina only, DINOv3 above BRAN retinal-only (Methods state that differences were computed before rounding): 0.640 minus 0.623 gives 0.017, text prints 0.016
+  Fig. 4 legend, largest gain (DINOv3) (Methods state that differences were computed before rounding): 0.695 minus 0.640 gives 0.055, text prints 0.056
+  Digestive problems and obesity cosine increase (Methods state that differences were computed before rounding): 0.011 minus -0.506 gives 0.517, text prints 0.518
+  INSPIRE primary, blood tests with context (Methods state that differences were computed before rounding): 0.942 minus 0.930 gives 0.012, text prints 0.013
+  9 differ, all covered by the Methods sentence 'Differences were computed before rounding.', 0 without it
+
+DISAGREEMENTS
